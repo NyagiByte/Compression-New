@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "abyssal_decor:dried_starfish"
+        }
+    ],
+    "result": {
+        "count": 1,
+        "item": "minecraft:bone_meal"
+    }
+}
