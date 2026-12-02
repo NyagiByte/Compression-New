@@ -1,0 +1,15 @@
+{
+    "type": "botania:mana_infusion",
+    "catalyst": {
+      "type": "block",
+      "block": "nyagibits_bytes:vinegar_starter_block",
+      "properties": {"level": "0"}
+    },
+    "input": {
+      "item": "nyagibits_bytes:sample_sodium_molybdate_dihydrate"
+    },
+    "mana": 5000,
+    "output": {
+      "item": "nyagibits_bytes:rock_digester"
+    }
+  }
