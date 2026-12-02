@@ -21,7 +21,7 @@
         "item": "chemlib:iodine"
       },
       {
-        "chance": 0.9,
+        "chance": 0.15,
         "item": "chemlib:copper_ii_sulfate_dust"
       },
 	  {
