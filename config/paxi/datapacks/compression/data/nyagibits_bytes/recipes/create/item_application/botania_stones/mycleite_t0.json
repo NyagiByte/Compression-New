@@ -1,0 +1,10 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {"item": "botania:metamorphic_fungal_stone"},
+    {"item": "nyagibits_bytes:rock_digester"}
+  ],
+  "results": [
+    {"item": "nyagibits_bytes:digested_mycelite"}
+  ]
+}
