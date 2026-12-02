@@ -18,6 +18,7 @@
   "compactmachines:tunnel_connection": null,
   "corpse:corpse": null,
   "entangled:entangled_block_component": null,
+  "getrotateditem:rot": null,
   "immersiveengineering:multiblock_icon": null,
   "immersiveengineering:multiblock_inventory": null,
   "immersiveengineering:multiblock_tank": null,

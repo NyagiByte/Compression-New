@@ -82,6 +82,11 @@
   "ammo_supply_box": {
     "auto_restock_cooldown": true
   },
+  "getrotateditem": {
+    "additional_formatting": true,
+    "rot": true,
+    "additional_formatting.whitelist": "botania:corporea_funnel"
+  },
   "jade": {
     "coordinates.rel": false,
     "distance": false,
