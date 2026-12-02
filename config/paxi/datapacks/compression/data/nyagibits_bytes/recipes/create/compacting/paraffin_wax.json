@@ -1,0 +1,17 @@
+{
+    "type": "create:compacting",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:paraffin_wax_unrefined"
+      }
+    ],
+    "results": [
+      {
+        "item": "immersivepetroleum:paraffin_wax"
+      },
+      {
+        "amount": 4,
+        "fluid": "nyagibits_bytes:anhydrous_toluene_fluid"
+      }
+    ]
+  }

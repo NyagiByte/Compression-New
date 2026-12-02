@@ -1,0 +1,18 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:slack_wax_separated"
+      },
+      {
+        "amount": 100,
+        "fluid": "nyagibits_bytes:anhydrous_toluene_fluid"
+      }
+    ],
+    "results": [
+      {
+        "amount": 1000,
+        "fluid": "nyagibits_bytes:slack_wax_dissolved_fluid"
+      }
+    ]
+  }

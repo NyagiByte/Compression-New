@@ -1,0 +1,25 @@
+{
+    "type": "immersivepetroleum:distillation",
+    "byproducts": [
+      {
+        "chance": "0.05",
+        "item": "nyagibits_bytes:residue_wax"
+      }
+    ],
+    "energy": 1024,
+    "input": {
+      "amount": 20,
+      "tag": "forge:residue_wax_unrefined"
+    },
+    "results": [
+      {
+        "amount": 5,
+        "fluid": "nyagibits_bytes:hydrocarbon_tar_fluid"
+      },
+      {
+        "amount": 1,
+        "fluid": "nyagibits_bytes:anhydrous_toluene_fluid"
+      }
+    ],
+    "time": 1
+  }

@@ -1,0 +1,25 @@
+{
+    "type": "immersivepetroleum:distillation",
+    "byproducts": [
+      {
+        "chance": "0.5",
+        "item": "nyagibits_bytes:paraffin_wax_unrefined"
+      }
+    ],
+    "energy": 1024,
+    "input": {
+      "amount": 50,
+      "tag": "forge:slack_wax_dissolved"
+    },
+    "results": [
+      {
+        "amount": 45,
+        "fluid": "nyagibits_bytes:residue_wax_unrefined_fluid"
+      },
+      {
+        "amount": 5,
+        "fluid": "nyagibits_bytes:hydrocarbon_tar_fluid"
+      }
+    ],
+    "time": 1
+  }

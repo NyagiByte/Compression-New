@@ -1,0 +1,25 @@
+{
+  "type": "lychee:random_block_ticking",
+  "post": [
+    {
+      "type": "drop_item",
+      "item": "nyagibits_bytes:slack_wax_separated"
+    },
+    {
+      "type": "place",
+  "block": {
+    "blocks": [
+      "nyagibits_bytes:residue_wax_unrefined_block"
+    ]
+  }
+    }
+  ],
+  "block_in": {
+    "blocks": [
+      "nyagibits_bytes:slack_wax_block"
+    ],
+    "state": {
+      "level": "0"
+    }
+  }
+}

@@ -14,8 +14,8 @@
     "tag": "minecraft:water"
   },
   "secondary_result": {
-    "chance": "0.024",
-    "item": "immersivepetroleum:paraffin_wax"
+    "chance": "0.05",
+    "item": "nyagibits_bytes:slack_wax_solid"
   },
   "time": 5
 }

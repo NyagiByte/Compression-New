@@ -1,0 +1,15 @@
+{
+    "type": "create:mixing",
+    "heatRequirement": "heated",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:slack_wax_solid"
+      }
+    ],
+    "results": [
+      {
+        "amount": 100,
+        "fluid": "nyagibits_bytes:slack_wax_fluid"
+      }
+    ]
+  }
