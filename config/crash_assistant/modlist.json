@@ -324,10 +324,10 @@
     "modId": "compressed_create_recipes",
     "version": "1.2.8"
   },
-  "compressedbotanics-1.2.2.jar": {
-    "jarName": "compressedbotanics-1.2.2.jar",
+  "compressedbotanics-1.3.0.jar": {
+    "jarName": "compressedbotanics-1.3.0.jar",
     "modId": "compressedbotanics",
-    "version": "1.2.2"
+    "version": "1.3.0"
   },
   "compressedcreativity-1.20.1-0.2.0-all.jar": {
     "jarName": "compressedcreativity-1.20.1-0.2.0-all.jar",
@@ -339,10 +339,10 @@
     "modId": "compressedengineering",
     "version": "1.4.12"
   },
-  "compressiontweaks-1.20.1-2.2.0.jar": {
-    "jarName": "compressiontweaks-1.20.1-2.2.0.jar",
+  "compressiontweaks-1.20.1-2.2.1-all.jar": {
+    "jarName": "compressiontweaks-1.20.1-2.2.1-all.jar",
     "modId": "compressiontweaks",
-    "version": "2.2.0"
+    "version": "2.2.1"
   },
   "configured-forge-1.20.1-2.2.3.jar": {
     "jarName": "configured-forge-1.20.1-2.2.3.jar",
@@ -467,10 +467,10 @@
     "modId": "createdeco",
     "version": "2.0.3-1.20.1-forge"
   },
-  "creatif-1.20.1-1.1.2.jar": {
-    "jarName": "creatif-1.20.1-1.1.2.jar",
+  "creatif-1.20.1-1.1.3.jar": {
+    "jarName": "creatif-1.20.1-1.1.3.jar",
     "modId": "creatif",
-    "version": "1.1.2"
+    "version": "1.1.3"
   },
   "CTM-1.20.1-1.1.10.jar": {
     "jarName": "CTM-1.20.1-1.1.10.jar",
@@ -787,6 +787,11 @@
     "modId": "geckolib",
     "version": "4.8.2"
   },
+  "getrotateditem-1.1.0.jar": {
+    "jarName": "getrotateditem-1.1.0.jar",
+    "modId": "getrotateditem",
+    "version": "1.1.0"
+  },
   "gliders-forge-1.1.7.jar": {
     "jarName": "gliders-forge-1.1.7.jar",
     "modId": "vc_gliders",
@@ -1064,9 +1069,6 @@
     "jarName": "midnightlib-forge-1.4.2.jar",
     "modId": "midnightlib",
     "version": "1.4.2"
-  },
-  "mixin-booster-0.1.3+1.20.1.jar": {
-    "jarName": "mixin-booster-0.1.3+1.20.1.jar"
   },
   "mixintracereforged-forge-1.0.0-1.20.1.jar": {
     "jarName": "mixintracereforged-forge-1.0.0-1.20.1.jar",

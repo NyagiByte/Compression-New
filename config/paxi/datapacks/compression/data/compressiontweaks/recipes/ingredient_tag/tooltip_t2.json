@@ -1,0 +1,8 @@
+{
+    "type": "compressiontweaks:ingredient_tag",
+    "tag": "forge:tier_groups/tier_2",
+    "ingredient": [
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "tacz:50bmg"}},
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "tacz:testgun"}}
+    ]
+}
