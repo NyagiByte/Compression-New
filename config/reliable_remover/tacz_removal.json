@@ -3,7 +3,9 @@
         "action": "remove",
         "items": [
             "tacz:ammo_storage",
-            "tacz:ammo_storage_gold"
+            "tacz:ammo_storage_gold",
+            "tacz:workbench_c",
+            "tacz:workbench_b"
         ]
     }
 ]
