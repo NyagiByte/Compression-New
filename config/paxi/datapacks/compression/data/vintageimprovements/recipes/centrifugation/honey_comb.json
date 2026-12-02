@@ -1,0 +1,18 @@
+{
+	"type":"vintageimprovements:centrifugation",
+	"ingredients": [ 
+		{
+		  "item": "minecraft:honeycomb"
+		}
+	],
+	"results": [
+		{
+			"item": "nyagibits_bytes:beeswax"
+		},
+		{
+			"fluid": "create:honey",
+			"amount": 100
+		}
+	],
+	"processingTime": 1000
+}

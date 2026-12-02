@@ -1,0 +1,26 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:leather_unprocessed_cow"
+      },
+      {
+        "item": "nyagibits_bytes:beeswax"
+      },
+      {
+        "amount": 100,
+        "fluid": "minecraft:water"
+      }
+    ],
+    "results": [
+      {
+        "count": 3,
+        "item": "nyagibits_bytes:leather_cow"
+      },
+      {
+        "chance": 0.2,
+        "count": 1,
+        "item": "nyagibits_bytes:scrap_meat"
+      }
+    ]
+  }

@@ -1,0 +1,20 @@
+{
+	"type":"vintageimprovements:pressurizing",
+	"secondaryFluidInput": 0,
+    "heatRequirement": "heated",
+    "ingredients": [
+      {
+        "amount": 250,
+        "fluid": "nyagibits_bytes:tall_oil_fluid"
+      },
+      {
+        "item": "nyagibits_bytes:beeswax"
+      }
+    ],
+    "results": [
+      {
+        "count": 8,
+        "item": "nyagibits_bytes:wood_sealant"
+      }
+    ]
+  }

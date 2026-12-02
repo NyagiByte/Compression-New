@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {"tag":"minecraft:wooden_slabs"},
+    "B": {"item":"nyagibits_bytes:beeswax"},
+    "C": {"tag":"minecraft:wooden_fences"}
+  },
+  "pattern": [
+    "ABA",
+    "AAA",
+    "C C"
+  ],
+  "result": {
+    "count": 8,
+    "item": "spelunkery:wooden_channel"
+  }
+}

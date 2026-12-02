@@ -1,0 +1,132 @@
+{
+    "type": "create:compacting",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:botania_schematic"
+      },
+      {
+        "item": "immersiveengineering:stick_treated"
+      },
+      {
+        "item": "nyagibits_bytes:beeswax"
+      },
+      {
+        "item": "mekanism:dust_charcoal"
+      },
+      {
+        "item": "mekanism:dust_charcoal"
+      },
+      {
+        "item": "mekanism:dust_charcoal"
+      },
+      {
+        "item": "mekanism:dust_charcoal"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "item": "nyagibits_bytes:wood_ash"
+      },
+      {
+        "amount": 250,
+        "fluid": "thermal:resin"
+      }
+    ],
+    "results": [
+      {
+        "count": 2,
+        "item": "botania:incense_stick"
+      }
+    ]
+  }
