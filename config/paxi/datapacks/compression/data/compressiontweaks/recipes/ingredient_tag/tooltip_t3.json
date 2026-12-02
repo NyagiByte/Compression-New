@@ -1,0 +1,16 @@
+{
+    "type": "compressiontweaks:ingredient_tag",
+    "tag": "forge:tier_groups/tier_3",
+    "ingredient": [
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "immersive_armorer:high_power_capacitor"}},
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "applied_armorer:etched_quartz_bullet"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:plasma_gun"}},
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "applied_armorer:niklas_pistol_semi_pride"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:extended_capacitor_3"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:muzzle_refit_extra_wires"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "applied_armorer:si_profession"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "applied_armorer:grip_lf11"}}
+    ]
+}

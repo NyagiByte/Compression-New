@@ -2,7 +2,25 @@
     "type": "compressiontweaks:ingredient_tag",
     "tag": "forge:tier_groups/tier_2",
     "ingredient": [
-        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "tacz:50bmg"}},
-        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "tacz:testgun"}}
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "immersive_armorer:ap_ammo"}},
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "immersive_armorer:cut_steel_rod"}},
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "immersive_armorer:chemical"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:assult_rifle"}},
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:railgun"}},
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:double_shotgun"}},
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:chemical_thrower"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "tacz:extended_mag_3"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "tacz:sniper_extended_mag_3"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "applied_armorer:extended_mid_mag_aa_3"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:extended_jar_3"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:muzzle_refit_face_melter"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:muzzle_focused_nozzle"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:stock_simple"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:muzzle_refit_electromagnetic_accelerator"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:muzzle_refit_fuel_stream_diffuser"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:scope_spyglass_ie"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:muzzle_refit_pressure_wave"}}
     ]
 }

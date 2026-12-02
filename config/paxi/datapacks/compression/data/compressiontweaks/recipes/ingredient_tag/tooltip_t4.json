@@ -1,0 +1,15 @@
+{
+    "type": "compressiontweaks:ingredient_tag",
+    "tag": "forge:tier_groups/tier_4",
+    "ingredient": [
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "immersive_armorer:20mm"}},
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "applied_armorer:cluster_quartz_bullet"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:dual_barrel_cannon"}},
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "applied_armorer:moritz_shotgun_sg914"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "tacz:scope_xl50"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "applied_armorer:muzzle_commander"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "applied_armorer:grip_sl_2"}}
+    ]
+}

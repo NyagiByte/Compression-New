@@ -1,0 +1,13 @@
+{
+    "type": "compressiontweaks:ingredient_tag",
+    "tag": "forge:tier_groups/tier_5",
+    "ingredient": [
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "applied_armorer:hard_core_quartz_bullet"}},
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "applied_armorer:fluix_battery"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "applied_armorer:moritz_sniper_semi_k30"}},
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "applied_armorer:moritz_mg_hmg22"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "applied_armorer:bracelet_zenith"}}
+    ]
+}

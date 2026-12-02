@@ -3,7 +3,17 @@
     "tag": "forge:tier_groups/tier_1",
     "ingredient": [
         {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "tacz:12g"}},
-        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "tacz:9mm"}}
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "immersive_armorer:454_casul"}},
+        {"type": "forge:partial_nbt", "item": "tacz:ammo", "nbt": {"AmmoId": "immersive_armorer:stream_capacitor"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:revolver"}},
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:standard_rail_pistol_mk3"}},
+        {"type": "forge:partial_nbt", "item": "tacz:modern_kinetic_gun", "nbt": {"GunId": "immersive_armorer:pump_shotgun"}},
+
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:sight_simple_reflex"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:bayonet_revolver"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:muzzle_extended_barrel"}},
+        {"type": "forge:partial_nbt", "item": "tacz:attachment", "nbt": {"AttachmentId": "immersive_armorer:grip_treated_wood_light"}}
         
     ]
 }
