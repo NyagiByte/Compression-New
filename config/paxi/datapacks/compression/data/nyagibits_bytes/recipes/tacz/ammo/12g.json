@@ -5,6 +5,14 @@
     "inputs":[
         {
             "base_ingredient":{
+                "item":"immersiveengineering:empty_shell"},
+                "count":8},
+        {
+            "base_ingredient":{
+                "item":"chemlib:lead_nugget"},
+                "count":4},
+        {
+            "base_ingredient":{
                 "item":"nyagibits_bytes:cordite"},
                 "count":1},
         {
@@ -13,11 +21,7 @@
                 "count":1},
         {
             "base_ingredient":{
-                "item":"create:brass_nugget"},
-                "count":1},
-        {
-            "base_ingredient":{
-                "item":"chemlib:lead_nugget"},
+                "tag":"forge:torn_fabric"},
                 "count":1}
             ],
     "result":{

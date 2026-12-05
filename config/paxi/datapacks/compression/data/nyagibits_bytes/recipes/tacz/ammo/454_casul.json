@@ -1,0 +1,30 @@
+{
+    "type":"immersiveengineering:blueprint",
+    "category":"bullet",
+    
+    "inputs":[
+        {
+            "base_ingredient":{
+                "item":"nyagibits_bytes:cordite"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"create:copper_nugget"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"create:brass_sheet"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"chemlib:lead_nugget"},
+                "count":1}
+            ],
+    "result":{
+        "count": 16,
+        "item":"tacz:ammo",
+        "nbt":{"AmmoId":"immersive_armorer:454_casul"}
+        }}
+
+
+        
