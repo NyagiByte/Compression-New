@@ -1,0 +1,30 @@
+{
+    "type":"immersiveengineering:blueprint",
+    "category":"weapons",
+    
+    "inputs":[
+        {
+            "base_ingredient":{
+                "item":"immersiveengineering:plate_steel"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"create:brass_sheet"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"immersiveengineering:treated_wood_horizontal"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"farmersdelight:iron_knife"},
+                "count":1}
+            ],
+    "result":{
+        "count": 1,
+        "item":"tacz:attachment",
+        "nbt":{"AttachmentId":"immersive_armorer:bayonet_revolver"}
+        }}
+
+
+        

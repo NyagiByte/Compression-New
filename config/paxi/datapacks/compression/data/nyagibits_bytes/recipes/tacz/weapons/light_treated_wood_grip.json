@@ -1,0 +1,22 @@
+{
+    "type":"immersiveengineering:blueprint",
+    "category":"weapons",
+    
+    "inputs":[
+        {
+            "base_ingredient":{
+                "item":"immersiveengineering:treated_wood_horizontal"},
+                "count":2},
+        {
+            "base_ingredient":{
+                "item":"immersiveengineering:stick_treated"},
+                "count":1}
+            ],
+    "result":{
+        "count": 1,
+        "item":"tacz:attachment",
+        "nbt":{"AttachmentId":"immersive_armorer:grip_treated_wood_light"}
+        }}
+
+
+        

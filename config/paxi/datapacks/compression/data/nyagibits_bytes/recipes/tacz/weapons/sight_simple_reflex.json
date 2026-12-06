@@ -1,0 +1,30 @@
+{
+    "type":"immersiveengineering:blueprint",
+    "category":"weapons",
+    
+    "inputs":[
+        {
+            "base_ingredient":{
+                "item":"immersiveengineering:plate_steel"},
+                "count":2},
+        {
+            "base_ingredient":{
+                "item":"immersiveengineering:treated_wood_horizontal"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"nyagibits_bytes:etched_redstone_plate"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"nyagibits_bytes:annealed_glass"},
+                "count":1}
+            ],
+    "result":{
+        "count": 1,
+        "item":"tacz:attachment",
+        "nbt":{"AttachmentId":"immersive_armorer:sight_simple_reflex"}
+        }}
+
+
+        

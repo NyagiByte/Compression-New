@@ -1,0 +1,26 @@
+{
+    "type":"immersiveengineering:blueprint",
+    "category":"weapons",
+    
+    "inputs":[
+        {
+            "base_ingredient":{
+                "item":"nyagibits_bytes:steel_stainless"},
+                "count":2},
+        {
+            "base_ingredient":{
+                "item":"chemlib:aluminum_plate"},
+                "count":1},
+        {
+            "base_ingredient":{
+                "item":"nyagibits_bytes:sponged_steel"},
+                "count":1}
+            ],
+    "result":{
+        "count": 1,
+        "item":"tacz:attachment",
+        "nbt":{"AttachmentId":"immersive_armorer:muzzle_extended_barrel"}
+        }}
+
+
+        
