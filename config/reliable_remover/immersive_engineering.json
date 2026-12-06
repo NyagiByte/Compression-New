@@ -1,0 +1,9 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "immersiveengineering:revolver",
+            "immersiveengineering:speedloader"
+        ]
+    }
+]

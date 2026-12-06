@@ -1,0 +1,38 @@
+{
+    "type":"immersiveengineering:blueprint",
+    "category":"weapons",
+    
+    "inputs":[
+        {
+            "base_ingredient":{
+                "item":"nyagibits_bytes:small_pipe_steel"},
+                "count":16},
+        {
+            "base_ingredient":{
+                "item":"createdeco:industrial_iron_sheet"},
+                "count":16},
+        {
+            "base_ingredient":{
+                "item":"immersiveengineering:plate_steel"},
+                "count":8},
+        {
+            "base_ingredient":{
+                "item":"nyagibits_bytes:fasteners"},
+                "count":8},
+        {
+            "base_ingredient":{
+                "item":"immersiveengineering:treated_wood_horizontal"},
+                "count":2},
+        {
+            "base_ingredient":{
+                "item":"vintageimprovements:steel_spring"},
+                "count":2}
+            ],
+    "result":{
+        "count": 1,
+        "item":"tacz:modern_kinetic_gun",
+        "nbt":{"GunId":"immersive_armorer:pump_shotgun"}
+        }}
+
+
+        
