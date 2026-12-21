@@ -352,8 +352,8 @@
 				type: "checkmark"
 			}]
 			title: "Rust Begone!"
-			x: -1.5d
-			y: -2.5d
+			x: -1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["387DFD801FA80B99"]
@@ -370,8 +370,8 @@
 				type: "item"
 			}]
 			title: "Chromominomium"
-			x: -0.5d
-			y: -3.0d
+			x: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["37F088321E6173EF"]
@@ -388,8 +388,8 @@
 				type: "item"
 			}]
 			title: "Like MSG for Steel"
-			x: 0.5d
-			y: -3.5d
+			x: 1.0d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -495,8 +495,8 @@
 				type: "checkmark"
 			}]
 			title: "Glass but more stronger"
-			x: -3.5d
-			y: -6.5d
+			x: -3.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["368547EA5877E132"]
@@ -518,8 +518,8 @@
 				type: "item"
 			}]
 			title: "Good ol' Glass"
-			x: -2.5d
-			y: -7.0d
+			x: -2.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["0AB5EE0F094264AB"]
@@ -539,8 +539,8 @@
 				type: "item"
 			}]
 			title: "Reinforced and Refined~"
-			x: -1.5d
-			y: -7.5d
+			x: -1.0d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -701,8 +701,8 @@
 				type: "item"
 			}]
 			title: "Dripping in that goodness"
-			x: -0.5d
-			y: -8.0d
+			x: 0.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3500F16244BD9D6C"]
@@ -772,8 +772,8 @@
 				type: "item"
 			}]
 			title: "A dash of beryllium"
-			x: 0.5d
-			y: -8.5d
+			x: 1.0d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -871,8 +871,8 @@
 				type: "checkmark"
 			}]
 			title: "How is this different from bricks?"
-			x: -4.0d
-			y: -7.5d
+			x: -3.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["35280773B6BDF401"]
@@ -893,8 +893,8 @@
 				type: "item"
 			}]
 			title: "Hi yes, furnace again"
-			x: -3.0d
-			y: -8.0d
+			x: -2.5d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -926,8 +926,8 @@
 				}
 			]
 			title: "Angry Industrial Pottery"
-			x: -2.0d
-			y: -8.5d
+			x: -1.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["127AB531315B4210"]
@@ -948,8 +948,8 @@
 				type: "item"
 			}]
 			title: "Clean the rock"
-			x: -1.0d
-			y: -9.0d
+			x: -0.5d
+			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -972,8 +972,8 @@
 				type: "checkmark"
 			}]
 			title: "Metal Melty Mixture"
-			x: -2.5d
-			y: -4.5d
+			x: -2.0d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -996,8 +996,8 @@
 				type: "checkmark"
 			}]
 			title: "Gray metal! My favorite!"
-			x: -2.0d
-			y: -3.5d
+			x: -1.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -1020,8 +1020,8 @@
 				type: "checkmark"
 			}]
 			title: "So what if clay, but better?"
-			x: -3.0d
-			y: -5.5d
+			x: -2.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["4FDE3B132728A444"]
@@ -1042,8 +1042,8 @@
 				type: "item"
 			}]
 			title: "Imagine if sand could cut you"
-			x: -2.0d
-			y: -6.0d
+			x: -1.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["57680DC6C96A3793"]
@@ -1064,8 +1064,8 @@
 				type: "item"
 			}]
 			title: "I hope you didnt process this lmao"
-			x: -1.0d
-			y: -6.5d
+			x: -0.5d
+			y: -5.5d
 		}
 		{
 			dependencies: [
@@ -1117,8 +1117,8 @@
 				}
 			]
 			title: "Mmmmmm fumes"
-			x: -1.5d
-			y: -5.0d
+			x: -1.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -1142,8 +1142,8 @@
 				type: "item"
 			}]
 			title: "Rocks for metal"
-			x: -0.5d
-			y: -5.5d
+			x: 0.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3E49771C9A1AF11D"]
@@ -1164,8 +1164,8 @@
 				type: "item"
 			}]
 			title: "Do not confuse this for baking soda"
-			x: 0.5d
-			y: -6.0d
+			x: 1.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0BF07A3A2129E4A1"]
@@ -1198,8 +1198,8 @@
 				}
 			]
 			title: "Braincell Killing Vapors"
-			x: -1.0d
-			y: -4.0d
+			x: -0.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["0867383E03CF03AB"]
@@ -1222,8 +1222,8 @@
 				type: "item"
 			}]
 			title: "Could of sworn the quest above is also this.."
-			x: 0.0d
-			y: -4.5d
+			x: 0.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["056F9E4C1BDBC15C"]
@@ -1334,8 +1334,8 @@
 				type: "checkmark"
 			}]
 			title: "Beautiful and clean"
-			x: -1.0d
-			y: -1.5d
+			x: -0.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["30B109F8DC8FC981"]
@@ -1363,8 +1363,8 @@
 				}
 			]
 			title: "Diluted Acetic Acid"
-			x: 0.0d
-			y: -2.0d
+			x: 0.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -1388,8 +1388,8 @@
 				type: "item"
 			}]
 			title: "two-ph-eno-thy-eth-anol"
-			x: 1.0d
-			y: -2.5d
+			x: 1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -1533,8 +1533,8 @@
 				type: "checkmark"
 			}]
 			title: "Crunchy Boule"
-			x: 0.0d
-			y: 0.5d
+			x: 0.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["551C5D4153F3D8D1"]
@@ -1562,8 +1562,8 @@
 				}
 			]
 			title: "Gambling"
-			x: 1.0d
-			y: 0.0d
+			x: 1.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["24FCC7B3C250F2D8"]
@@ -1584,8 +1584,8 @@
 				type: "item"
 			}]
 			title: "Our problems Argon(e)"
-			x: 2.0d
-			y: -0.5d
+			x: 2.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["4B88B2632966F946"]
@@ -1673,8 +1673,8 @@
 				type: "checkmark"
 			}]
 			title: "Perfect for aquariums"
-			x: 0.5d
-			y: 1.5d
+			x: 1.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["6A60597D0E27046C"]
@@ -1708,8 +1708,8 @@
 				}
 			]
 			title: "Pack it in and pray it doesnt explode"
-			x: 1.5d
-			y: 1.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["4412A953C2422FBE"]
@@ -1730,8 +1730,8 @@
 				type: "item"
 			}]
 			title: "So much sulfurrrrrr"
-			x: 2.5d
-			y: 0.5d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -1755,8 +1755,8 @@
 				type: "item"
 			}]
 			title: "Also quite toxic"
-			x: 3.5d
-			y: 0.0d
+			x: 4.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -2035,8 +2035,8 @@
 				type: "checkmark"
 			}]
 			title: "Do Not Take With Medicine!!!!"
-			x: -0.5d
-			y: -0.5d
+			x: 0.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["4D3DF93F34A14E87"]
@@ -2057,8 +2057,8 @@
 				type: "item"
 			}]
 			title: "Alr lets get ya boilin'"
-			x: 0.5d
-			y: -1.0d
+			x: 1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5838A626ED8F0E27"]
@@ -2079,8 +2079,8 @@
 				type: "item"
 			}]
 			title: "Acid but more"
-			x: 1.5d
-			y: -1.5d
+			x: 2.0d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -2220,8 +2220,8 @@
 				type: "checkmark"
 			}]
 			title: "Wait we have to scale these?"
-			x: 1.0d
-			y: 2.5d
+			x: 1.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["57F177720529C750"]
@@ -2242,8 +2242,8 @@
 				type: "item"
 			}]
 			title: "Just breath out really hard"
-			x: 2.0d
-			y: 2.0d
+			x: 2.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["29346FA747ECB3B9"]
@@ -2264,8 +2264,8 @@
 				type: "item"
 			}]
 			title: "Hepeptetetptep what the hell"
-			x: 3.0d
-			y: 1.5d
+			x: 3.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["07E1088AA73FF590"]
@@ -2491,8 +2491,8 @@
 				type: "checkmark"
 			}]
 			title: "Parasect Soup"
-			x: 1.5d
-			y: 3.5d
+			x: 2.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["3530206414F3F62A"]
@@ -2514,8 +2514,8 @@
 				type: "item"
 			}]
 			title: "Stoned on Shrooms"
-			x: 2.5d
-			y: 3.0d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["0BDF4685AD5AA392"]
@@ -2563,8 +2563,8 @@
 				}
 			]
 			title: "Yummy Chitin &mSoup&rSolution"
-			x: 3.5d
-			y: 2.5d
+			x: 4.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["61558C9879828CE9"]
@@ -2595,8 +2595,8 @@
 				}
 			]
 			title: "Not so yummy anymore"
-			x: 4.5d
-			y: 2.0d
+			x: 5.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["4B80B3418A01F813"]
@@ -2618,8 +2618,8 @@
 				type: "item"
 			}]
 			title: "When in doubt, add dangerous chemicals"
-			x: 5.5d
-			y: 1.5d
+			x: 6.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -2765,8 +2765,8 @@
 				type: "checkmark"
 			}]
 			title: "Itty Bitty Ca- *bang*"
-			x: 1.5d
-			y: 5.5d
+			x: 0.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["1C570F4478B123BA"]
@@ -2787,8 +2787,8 @@
 				type: "item"
 			}]
 			title: "A Sprinkle Of Heavy Metal"
-			x: 3.5d
-			y: 6.5d
+			x: 2.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["654419675F278563"]
@@ -2809,8 +2809,8 @@
 				type: "item"
 			}]
 			title: "Painfully Important"
-			x: 2.5d
-			y: 6.0d
+			x: 1.5d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -2901,8 +2901,8 @@
 				type: "checkmark"
 			}]
 			title: "Stinky Industrial Heaven"
-			x: 2.0d
-			y: 4.5d
+			x: 1.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["018C4CE17066E57D"]
@@ -2925,8 +2925,8 @@
 				type: "item"
 			}]
 			title: "Kawah Ijen Devil's Gold"
-			x: 3.0d
-			y: 4.5d
+			x: 2.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["4CA5BE4D9B354E6E"]
@@ -2947,8 +2947,8 @@
 				type: "item"
 			}]
 			title: "Catalytic Stinkyness"
-			x: 4.0d
-			y: 4.5d
+			x: 3.5d
+			y: 6.5d
 		}
 		{
 			dependencies: [
@@ -3081,8 +3081,8 @@
 				type: "item"
 			}]
 			title: "Sulfur But More"
-			x: 5.0d
-			y: 4.5d
+			x: 4.5d
+			y: 7.0d
 		}
 		{
 			dependencies: [
@@ -3175,8 +3175,8 @@
 				type: "item"
 			}]
 			title: "Hey, Not Too Rough"
-			x: 0.0d
-			y: -7.0d
+			x: 0.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3C4B07E23A3D8AE8"]
@@ -3197,8 +3197,145 @@
 				type: "item"
 			}]
 			title: "Tasty Tiles"
-			x: 1.0d
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["4B88B2632966F946"]
+			dependency_requirement: "one_completed"
+			description: ["This is the scaling tree for wool utilization"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: "thermal:white_rockwool"
+			id: "166F07DEB92FDECF"
+			rewards: [{
+				id: "728AC09163C4D5C9"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			tasks: [{
+				id: "75DD0C4C0F494007"
+				title: "Wool Tree"
+				type: "checkmark"
+			}]
+			title: "Organic Fiber Factory"
+			x: -4.0d
 			y: -7.5d
+		}
+		{
+			dependencies: [
+				"166F07DEB92FDECF"
+				"4CBFDFBD1A71E6B4"
+			]
+			description: [
+				"By soaking the raw fleece in a cleaning solution, all sorts of dirt and left over sheep \"organics\" can be stripped off. Making for a slightly cleaner product."
+				""
+				"&bx2 To most wool recipes"
+				""
+				"&6Borax \\& Soap boost this step further"
+			]
+			icon: "nyagibits_bytes:wool_scoured"
+			id: "6C6CF61B82C4F4A6"
+			rewards: [{
+				id: "1A2DB504607C9932"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0941DD36C29AA55D"
+					item: "mekanism:salt"
+					type: "item"
+				}
+				{
+					id: "595BC1C6CB99369E"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+				{
+					id: "794C6DDC01BCF7F4"
+					item: "nyagibits_bytes:wool_scoured"
+					type: "item"
+				}
+			]
+			title: "Salted Mutton"
+			x: -3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6C6CF61B82C4F4A6"]
+			description: [
+				"By combing and pulling threads parallel to each other, a more uniform product can be achieved."
+				""
+				"&bx2 Stacking - To most wool recipes"
+			]
+			icon: "nyagibits_bytes:wool_carded"
+			id: "20994AF50CEEF8B1"
+			rewards: [{
+				id: "40BA3FAC205E495E"
+				item: "nyagibits_bytes:tier_one_strawberry"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2A6AEEBD9D00AD88"
+					item: "vintageimprovements:spring_coiling_machine"
+					type: "item"
+				}
+				{
+					id: "480FF861C9DA0B7F"
+					item: "nyagibits_bytes:wool_carded"
+					type: "item"
+				}
+			]
+			title: "Hyper Sheep Threading"
+			x: -2.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["20994AF50CEEF8B1"]
+			description: [
+				"Weaving the carded wool into strands of yarn. A finalized easy to use product is reached from what was once the outfit of a sheep. Perv"
+				""
+				"&bx2 Stacking - To most wool recipes"
+			]
+			icon: "nyagibits_bytes:wool_yarn"
+			id: "6E310689BC685C7F"
+			rewards: [{
+				id: "0DA5E286E02C36FA"
+				item: "nyagibits_bytes:tier_one_strawberry"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3C7ABEEB319A406E"
+					item: {
+						Count: 1
+						id: "botania:manasteel_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "641F298BFE592858"
+					item: "create:deployer"
+					type: "item"
+				}
+				{
+					id: "4D2F3A4865AC6AF4"
+					item: "immersiveengineering:stick_treated"
+					type: "item"
+				}
+				{
+					id: "61ABB94A62FC9AA4"
+					item: "nyagibits_bytes:wool_yarn"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -9.0d
 		}
 	]
 	subtitle: ["I NEED MORE STUFF"]

@@ -3584,28 +3584,6 @@
 		}
 		{
 			dependencies: ["61BB0BE47F3A6F46"]
-			id: "3F03967719FCBD5D"
-			rewards: [{
-				id: "142767FAFB2D4E92"
-				item: "nyagibits_bytes:tier_one_strawberry"
-				type: "item"
-			}]
-			tasks: [{
-				id: "116F95A19DC444D3"
-				item: {
-					Count: 1
-					id: "tacz:workbench_b"
-					tag: {
-						BlockId: "immersive_armorer:workbench"
-					}
-				}
-				type: "item"
-			}]
-			x: 8.5d
-			y: 6.0d
-		}
-		{
-			dependencies: ["61BB0BE47F3A6F46"]
 			description: ["Cordite is required for proper bullet production!"]
 			id: "07BB274AC9656DA0"
 			rewards: [{
@@ -3621,7 +3599,7 @@
 			}]
 			title: "Cording my ite"
 			x: 8.5d
-			y: 4.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["0DF4A5D93043E618"]
@@ -3787,8 +3765,15 @@
 		}
 		{
 			dependencies: [
-				"3F03967719FCBD5D"
 				"07BB274AC9656DA0"
+				"5CBD2601022F5420"
+			]
+			description: [
+				"Bullets! Not much here to say. Presumably everyone knows what this is."
+				""
+				"Given their rather &etedious nature to produce by hand&r, &aautomating their production&r is highly recommended."
+				"{@pagebreak}"
+				"Especially for a certain later &atier&r..."
 			]
 			id: "36C87DA3F60FCC4B"
 			rewards: [{
@@ -3796,22 +3781,109 @@
 				item: "nyagibits_bytes:tier_one_strawberry"
 				type: "item"
 			}]
-			tasks: [{
-				id: "680D64D656188189"
-				item: {
-					Count: 1
-					id: "tacz:modern_kinetic_gun"
-					tag: {
-						GunCurrentAmmoCount: 8
-						GunFireMode: "SEMI"
-						GunId: "immersive_armorer:revolver"
-						HasBulletInBarrel: 1b
+			subtitle: "Express Metal Delivery!"
+			tasks: [
+				{
+					id: "0710632F2EC2EC08"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "tacz:12g"
+						}
 					}
+					type: "item"
 				}
+				{
+					id: "538B0676CB7729F1"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "immersive_armorer:stream_capacitor"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "521CB7F3B4BF0366"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "immersive_armorer:454_casul"
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "A Tiny Unit Of Freedom"
+			x: 6.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["36C87DA3F60FCC4B"]
+			description: [
+				"Weapon utilization comes down to personal preference of range, firepower, speed, and recoil."
+				""
+				"It is recommended to try all 3 to get a feel for them."
+				"{@pagebreak}"
+				"This is your second and final warning to not ignore &aweapons&r."
+			]
+			id: "54D25D213A2DF815"
+			rewards: [{
+				id: "24F7F828F7C79BA8"
+				item: "nyagibits_bytes:tier_one_strawberry"
 				type: "item"
 			}]
-			x: 7.0d
-			y: 4.5d
+			subtitle: "Used against the minecraft pigs"
+			tasks: [
+				{
+					id: "50C2841A7C4C6A7A"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunCurrentAmmoCount: 8
+							GunFireMode: "SEMI"
+							GunId: "immersive_armorer:revolver"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "11DB40F05BB80092"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunCurrentAmmoCount: 12
+							GunFireMode: "AUTO"
+							GunId: "immersive_armorer:standard_rail_pistol_mk3"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7B9166C764949800"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunCurrentAmmoCount: 4
+							GunFireMode: "SEMI"
+							GunId: "immersive_armorer:pump_shotgun"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Panther Shopping List"
+			x: 5.5d
+			y: 4.0d
 		}
 	]
 	subtitle: ["Machines greased with mana"]

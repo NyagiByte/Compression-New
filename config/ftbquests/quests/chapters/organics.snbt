@@ -262,7 +262,11 @@
 				"4DC6F1A0241AA002"
 				"63EDC0EBBEFA483E"
 			]
-			description: ["Block 'o Wool. You already know the deal here get some shears"]
+			description: [
+				"Block 'o Wool. You already know the deal here get some shears."
+				""
+				"&6Advanced processing uses detailed in &l&bScale Tree I&r"
+			]
 			hide_until_deps_visible: true
 			id: "700DE235CD7B7063"
 			rewards: [{
