@@ -7,26 +7,228 @@
 	id: "4868C21F1AD60E47"
 	order_index: 13
 	quest_links: [ ]
-	quests: [{
-		dependencies: [
-			"3BEACE9F3F1EC3AA"
-			"1D2C0C6498C3243F"
-		]
-		dependency_requirement: "one_completed"
-		description: ["Hello! If you are reading this you are too early! The pack is &6WIP&r! The quests here provide a quick overview of what is intended for the devin'"]
-		hide_until_deps_complete: true
-		icon: "blockofsky:void_block"
-		id: "32EEB8DA9FD5A35F"
-		size: 4.0d
-		tasks: [{
-			id: "0CC85434D18944F2"
-			item: "ftbquests:missing_item"
-			type: "item"
-		}]
-		title: "Abstract Imaginary Space"
-		x: 0.0d
-		y: 0.0d
-	}]
+	quests: [
+		{
+			dependencies: [
+				"1D2C0C6498C3243F"
+				"18991578DDF52C60"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Hello! If you are reading this you are too early! The pack is &6WIP&r! The quests here provide a quick overview of what is intended for the devin'"]
+			hide_until_deps_complete: true
+			icon: "blockofsky:void_block"
+			id: "32EEB8DA9FD5A35F"
+			size: 4.0d
+			tasks: [{
+				id: "0CC85434D18944F2"
+				item: "ftbquests:missing_item"
+				type: "item"
+			}]
+			title: "Abstract Imaginary Space"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32EEB8DA9FD5A35F"]
+			description: [
+				"The reality destroying fight to brutalize the gods has yielded some truly remarkable data about the fundamental structure of existance."
+				""
+				"There are some considerable gaps left however... And &cI&r *do* have some fragments of their flesh... Hmmm"
+			]
+			icon: "pneumaticcraft:network_data_storage"
+			id: "3C8A83F9690C4E62"
+			tasks: [{
+				id: "629ECB0B5A1DF9A9"
+				type: "checkmark"
+			}]
+			title: "Training Data"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3C8A83F9690C4E62"]
+			description: [
+				"After building The Torture Nexus:tm: and wiring in the neural interfaces to the fragments of flesh that remain. Simulated fights can be done to grant a trickle of data regarding reality itself."
+				""
+				"This being the flesh of primordial gods that govern existance itself, the simulations have real knock-on effects outside of the computer. This chaos really needs to be tamped down, else a bubble of false vacuum will erupt out of nothing. Scary"
+			]
+			icon: "biomancy:biometric_membrane"
+			id: "23E8F671E8C3E519"
+			tasks: [{
+				id: "15A6A9979FAE7040"
+				title: "Torture Nexus Biochamber"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["23E8F671E8C3E519"]
+			description: ["These rules are incredibly difficult to make sense of. So many nested layers of behaviors. It would be reckless to proceed without having an understanding of the behaviors here."]
+			icon: "xkdeco:screen_list"
+			id: "4955363C12FA449D"
+			tasks: [{
+				id: "7968823CF2DC3D28"
+				type: "checkmark"
+			}]
+			title: "Fickle Rules"
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"4955363C12FA449D"
+				"4955363C12FA449D"
+			]
+			description: ["&4Build A Command Block&r"]
+			icon: "compactmachines:wall"
+			id: "02BE0C86D5D8C893"
+			tasks: [{
+				id: "5E7578DCD349E4F9"
+				type: "checkmark"
+			}]
+			title: "Surely This Is Safe"
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"23E8F671E8C3E519"
+				"02BE0C86D5D8C893"
+			]
+			description: ["As it turns out putting fragments of the god's flesh under hellish conditions allows their remaining resentment towards &cme&r to grow the flesh itself. This seems technologically useful!"]
+			icon: "botania:rune_wrath"
+			id: "3F40D79DDC3249C6"
+			tasks: [{
+				id: "7B3B43667E47F4EA"
+				type: "checkmark"
+			}]
+			title: "Agonized Propagation"
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3F40D79DDC3249C6"]
+			description: ["Having direct contact to fundamental laws in material engineering technology that is functionally magical is within scope. Wonder what sort of &cself&r-violating stuff &cI&r can come up with"]
+			icon: "botania:black_hole_talisman"
+			id: "11B2F61319384B2A"
+			tasks: [{
+				id: "77914417AF2EFE28"
+				type: "checkmark"
+			}]
+			title: "Clarktech"
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3F40D79DDC3249C6"]
+			description: [
+				"All of this extra flesh has lead to some truly ground breaking material science advancements. These materials are borderling magical."
+				""
+				"&cTheir limits should be fully tested&r"
+			]
+			icon: "biomancy:smooth_primal_flesh"
+			id: "7BC81456817F7E7A"
+			tasks: [{
+				id: "1BF84743BB469AA3"
+				type: "checkmark"
+			}]
+			title: "Bathing In Divine Flesh"
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"7BC81456817F7E7A"
+				"11B2F61319384B2A"
+			]
+			description: ["A Machine capable of on-the-fly collecting the environment to self propogate is all but mandatory for the scale of task in front of &cme&r. Exponential will not cut it, but a quadratic start is better than nothing."]
+			icon: "copycats:copycat_block"
+			id: "7F9212F7AE9EB3C0"
+			tasks: [{
+				id: "596938CB13B77E7F"
+				type: "checkmark"
+			}]
+			title: "Von Neumann Machine"
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"09C3EFB7D2DA1E74"
+				"7F9212F7AE9EB3C0"
+				"63C7140DED1C87F1"
+			]
+			description: ["[Universal Paperclips Flavored Minigame]"]
+			icon: "farmersdelight:rotten_tomato"
+			id: "35BF949AF7B1B5A3"
+			tasks: [{
+				id: "48BF6BC70CA67126"
+				type: "checkmark"
+			}]
+			title: "Value Drift"
+			x: 4.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["11B2F61319384B2A"]
+			description: [
+				"Capturing the greater cosmos will need a dramatic expansion in spatial compression technologies."
+				""
+				"Various deep-scanning structures will be needed as well to identify anything useful or interesting. Most of space is rocks after all"
+			]
+			icon: "ae2:spatial_storage_cell_128"
+			id: "09C3EFB7D2DA1E74"
+			tasks: [{
+				id: "1730008E99CA289D"
+				type: "checkmark"
+			}]
+			title: "Damascus Folded Spacetime"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["35BF949AF7B1B5A3"]
+			description: ["Converting the monolithic time needle into a cosmic collector is in order. Lets make the numbers go up for real"]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						Items: [ ]
+						Size: 2
+					}
+				}
+				id: "immersiveengineering:skyhook"
+			}
+			id: "7B8300174FECF1F6"
+			tasks: [{
+				id: "02247134D4E36096"
+				type: "checkmark"
+			}]
+			title: "Makeover"
+			x: 4.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["02BE0C86D5D8C893"]
+			description: [
+				"The command block seems to &4strongly dislike&r certain operations. It makes the fabric of reality too unstable to hold together."
+				""
+				"Even more conerningly very weak modifications still cause catastrophic effects. &cI&r can feel &cmy&r atoms burning and freezing at random. The laws themselves are no longer being held up due to the absense of those two."
+				""
+				"Need some stabilization for this region of space to at least &4finish the job&r"
+			]
+			icon: "ae2:spatial_anchor"
+			id: "63C7140DED1C87F1"
+			tasks: [{
+				id: "0A9357623775AF73"
+				type: "checkmark"
+			}]
+			title: "Scranton Reality Anchor"
+			x: -1.5d
+			y: -7.5d
+		}
+	]
 	subtitle: ["&cTo continue what was started"]
 	title: " &6Tier 13&b - All that begins..."
 }
