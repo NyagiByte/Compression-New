@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"minecraft:dark_oak_planks"},
+      "B": {"tag":"handcrafted:cushions"},
+      "C": {"item":"nyagibits_bytes:wool_scoured"}
+    },
+    "pattern": [
+      "CBC",
+      "AAA"
+    ],
+    "result": {
+        "count": 4,
+        "item": "handcrafted:dark_oak_couch"
+    }
+  }
