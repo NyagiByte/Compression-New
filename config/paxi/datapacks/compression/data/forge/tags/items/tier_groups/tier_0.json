@@ -17314,6 +17314,8 @@
         "quark:carrot_crate",
         "quark:potato_crate",
         "biomeswevegone:white_sage",
-        "biomeswevegone:winter_cyclamen"
+        "biomeswevegone:winter_cyclamen",
+        "minecraft:bundle",
+        "nyagibits_bytes:wool_scoured"
     ]
   }

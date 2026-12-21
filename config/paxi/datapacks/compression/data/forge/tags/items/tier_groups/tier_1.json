@@ -4767,6 +4767,22 @@
         "nyagibits_bytes:magimorphic_catalytic_system",
         "nyagibits_bytes:crude_geology_test",
         "nyagibits_bytes:used_crude_geology_test",
-        "nyagibits_bytes:lab_notebook_with_crude_geology_data"
+        "nyagibits_bytes:lab_notebook_with_crude_geology_data",
+        "nyagibits_bytes:beeswax",
+        "nyagibits_bytes:slack_wax_solid",
+        "nyagibits_bytes:slack_wax_separated",
+        "nyagibits_bytes:paraffin_wax_unrefined",
+        "nyagibits_bytes:residue_wax",
+        "nyagibits_bytes:rock_digester",
+        "nyagibits_bytes:digested_fuchsite",
+        "nyagibits_bytes:digested_talc",
+        "nyagibits_bytes:digested_gneiss",
+        "nyagibits_bytes:digested_mycelite",
+        "nyagibits_bytes:digested_cataclasite",
+        "nyagibits_bytes:digested_solite",
+        "nyagibits_bytes:digested_lunite",
+        "nyagibits_bytes:digested_talc_rosy",
+        "nyagibits_bytes:wool_carded",
+        "nyagibits_bytes:wool_yarn"
     ]
   }
