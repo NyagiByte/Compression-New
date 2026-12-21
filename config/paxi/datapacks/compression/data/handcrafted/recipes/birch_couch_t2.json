@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"minecraft:birch_planks"},
+      "B": {"tag":"handcrafted:cushions"},
+      "C": {"item":"nyagibits_bytes:wool_carded"}
+    },
+    "pattern": [
+      "CBC",
+      "AAA"
+    ],
+    "result": {
+        "count": 8,
+        "item": "handcrafted:birch_couch"
+    }
+  }
