@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"natures_spirit:wisteria_planks"},
+      "B": {"tag":"handcrafted:cushions"},
+      "C": {"item":"nyagibits_bytes:wool_yarn"}
+    },
+    "pattern": [
+      "CBC",
+      "AAA"
+    ],
+    "result": {
+        "count": 16,
+        "item": "everycomp:hc/natures_spirit/wisteria_couch"
+    }
+  }

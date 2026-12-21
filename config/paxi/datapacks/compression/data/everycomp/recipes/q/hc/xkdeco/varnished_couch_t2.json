@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"xkdeco:varnished_planks"},
+      "B": {"tag":"handcrafted:cushions"},
+      "C": {"item":"nyagibits_bytes:wool_yarn"}
+    },
+    "pattern": [
+      "CBC",
+      "AAA"
+    ],
+    "result": {
+        "count": 8,
+        "item": "everycomp:hc/xkdeco/varnished_couch"
+    }
+  }
