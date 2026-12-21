@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"nyagibits_bytes:wool_scoured"},
+      "B": {"item":"minecraft:feather"}
+    },
+    "pattern": [
+      "AAA",
+      "BBB",
+      "AAA"
+    ],
+    "result": {
+      "count": 32,
+      "item": "handcrafted:white_cushion"
+    }
+  }

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": false,
+  "category": "misc",
+  "pattern": [
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:nuggets/copper"
+    },
+    "B": {
+      "item": "nyagibits_bytes:wool_yarn"
+    }
+  },
+  "result": {
+    "item": "creatif:ingredient_filter",
+    "count": 8
+  }
+}

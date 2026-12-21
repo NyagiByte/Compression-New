@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {"item":"minecraft:iron_nugget"},
+    "B": {"item":"nyagibits_bytes:wool_carded"}
+  },
+  "pattern": [
+    "ABA"
+  ],
+  "result": {
+    "count": 4,
+    "item": "create:filter"
+  }
+}

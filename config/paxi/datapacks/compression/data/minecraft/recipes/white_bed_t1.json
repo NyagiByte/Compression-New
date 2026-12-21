@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {"item":"minecraft:heavy_weighted_pressure_plate"},
+    "B": {"item":"nyagibits_bytes:wool_scoured"},
+    "C": {"item":"handcrafted:white_cushion"},
+    "D": {"item":"minecraft:repeater"},
+    "E": {"item":"minecraft:powered_rail"},
+    "F": {"item":"minecraft:tnt_minecart"},
+    "G": {"tag":"minecraft:planks"}
+  },
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GGG"
+  ],
+  "result": {
+    "count": 2,
+    "item": "minecraft:white_bed"
+  }
+}

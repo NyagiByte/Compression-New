@@ -1,0 +1,25 @@
+{
+    "type": "create:milling",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:wool_yarn"
+      }
+    ],
+    "processingTime": 50,
+    "results": [
+      {
+        "count": 16,
+        "item": "nyagibits_bytes:torn_wool_ball"
+      },
+      {
+        "chance": 0.75,
+        "count": 4,
+        "item": "nyagibits_bytes:torn_wool_ball"
+      },
+      {
+        "chance": 0.05,
+        "count": 1,
+        "item": "mekanism:sawdust"
+      }
+    ]
+  }

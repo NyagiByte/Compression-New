@@ -10,7 +10,7 @@
     "C": {"tag": "forge:chests/wooden"},
     "P": {"item": "nyagibits_bytes:sealed_pouch"},
     "W": {"tag": "forge:wool"},
-    "S": {"tag": "forge:string"},
+    "S": {"tag": "forge:string_group"},
     "L": {"tag": "forge:leather"}
   },
   "pattern": [

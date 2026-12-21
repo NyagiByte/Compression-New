@@ -1,0 +1,61 @@
+{
+    "type": "create:mixing",
+    "heatRequirement": "heated",
+    "ingredients": [
+      {
+        "item": "minecraft:cyan_wool"
+      },
+      {
+        "item": "minecraft:cyan_wool"
+      },
+      {
+        "item": "minecraft:cyan_wool"
+      },
+      {
+        "item": "minecraft:cyan_wool"
+      },
+      {
+        "item": "minecraft:cyan_wool"
+      },
+      {
+        "item": "minecraft:cyan_wool"
+      },
+      {
+        "item": "minecraft:cyan_wool"
+      },
+      {
+        "item": "minecraft:cyan_wool"
+      },
+      {
+        "tag": "forge:salt"
+      },
+      {
+        "item": "nuclearcraft:borax_dust"
+      },
+      {
+        "item": "supplementaries:soap"
+      },
+      {
+        "amount": 800,
+        "fluid": "minecraft:water"
+      }
+    ],
+    "results": [
+      {
+        "count": 24,
+        "item": "nyagibits_bytes:wool_scoured"
+      },
+      {
+        "count": 8,
+        "item": "nyagibits_bytes:torn_wool_ball"
+      },
+      {
+        "amount": 400,
+        "fluid": "nyagibits_bytes:salt_water_fluid"
+      },
+      {
+        "chance": 0.8,
+        "item": "minecraft:cyan_dye"
+      }
+    ]
+  }

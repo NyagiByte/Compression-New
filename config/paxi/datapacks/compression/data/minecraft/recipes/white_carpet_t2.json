@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {"item":"nyagibits_bytes:wool_carded"}
+  },
+  "pattern": [
+    "AA "
+  ],
+  "result": {
+    "count": 12,
+    "item": "minecraft:white_carpet"
+  }
+}

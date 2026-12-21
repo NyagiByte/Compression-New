@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {"item":"nyagibits_bytes:wool_scoured"},
+    "B": {"tag":"botania:petals"}
+  },
+  "pattern": [
+    "ABA",
+    "A A",
+    " A "
+  ],
+  "result": {
+    "count": 2,
+    "item":"botania:flower_bag"
+}
+}

@@ -1,0 +1,40 @@
+{
+    "type": "create:mixing",
+    "heatRequirement": "heated",
+    "ingredients": [
+      {
+        "item": "minecraft:lime_wool"
+      },
+      {
+        "item": "minecraft:lime_wool"
+      },
+      {
+        "tag": "forge:salt"
+      },
+      {
+        "item": "nuclearcraft:borax_dust"
+      },
+      {
+        "amount": 200,
+        "fluid": "minecraft:water"
+      }
+    ],
+    "results": [
+      {
+        "count": 4,
+        "item": "nyagibits_bytes:wool_scoured"
+      },
+      {
+        "count": 4,
+        "item": "nyagibits_bytes:torn_wool_ball"
+      },
+      {
+        "amount": 100,
+        "fluid": "nyagibits_bytes:salt_water_fluid"
+      },
+      {
+        "chance": 0.2,
+        "item": "minecraft:lime_dye"
+      }
+    ]
+  }

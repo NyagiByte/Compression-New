@@ -1,0 +1,87 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {"item": "nyagibits_bytes:wool_carded"},
+    "loops": 1,
+    "results": [
+      {
+        "chance": 80.0,
+        "item": "nyagibits_bytes:wool_yarn"
+      },
+      {
+        "chance": 15.0,
+        "item": "nyagibits_bytes:wool_scoured"
+      },
+      {
+        "chance": 5.0,
+        "item": "nyagibits_bytes:torn_wool_ball"
+      }
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "nyagibits_bytes:wool_carded"
+          },
+          {
+            "tag": "minecraft:hoes"
+          }  
+        ],
+        "results": [
+          {
+            "item": "nyagibits_bytes:wool_carded"
+        }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "nyagibits_bytes:wool_carded"
+          },
+          {
+            "tag": "minecraft:hoes"
+          }  
+        ],
+        "results": [
+          {
+            "item": "nyagibits_bytes:wool_carded"
+        }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "nyagibits_bytes:wool_carded"
+          },
+          {
+            "tag": "minecraft:hoes"
+          }  
+        ],
+        "results": [
+          {
+            "item": "nyagibits_bytes:wool_carded"
+        }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "nyagibits_bytes:wool_carded"
+          },
+          {
+            "item": "immersiveengineering:stick_treated"
+          }  
+        ],
+        "results": [
+          {
+            "item": "nyagibits_bytes:wool_carded"
+        }
+        ]
+      }
+
+    ],
+    "transitionalItem": {"item": "nyagibits_bytes:wool_carded"}
+  }

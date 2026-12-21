@@ -1,0 +1,20 @@
+{
+    "type": "create:milling",
+    "ingredients": [
+      {
+        "item": "nyagibits_bytes:wool_carded"
+      }
+    ],
+    "processingTime": 50,
+    "results": [
+      {
+        "count": 12,
+        "item": "nyagibits_bytes:torn_wool_ball"
+      },
+      {
+        "chance": 0.5,
+        "count": 4,
+        "item": "nyagibits_bytes:torn_wool_ball"
+      }
+    ]
+  }

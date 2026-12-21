@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"nyagibits_bytes:wool_yarn"},
+      "B": {"tag":"forge:string_group"}
+    },
+    "pattern": [
+      "BBB",
+      "AAA",
+      " A "
+    ],
+    "result": {
+      "count": 48,
+      "item": "supplementaries:bunting"
+    }
+  }

@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"nyagibits_bytes:wool_scoured"}
+    },
+    "pattern": [
+      "AAA"
+    ],
+    "result": {
+      "count": 16,
+      "item": "handcrafted:white_sheet"
+    }
+  }

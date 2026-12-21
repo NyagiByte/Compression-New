@@ -1,0 +1,14 @@
+{
+	"type":"vintageimprovements:coiling",
+	"ingredients": [ {
+      "item": "nyagibits_bytes:wool_scoured"
+    }
+  ],
+	"results": [
+		{
+			"item": "nyagibits_bytes:wool_carded",
+			"count": 1
+		}
+	],
+  "processingTime": 60
+}

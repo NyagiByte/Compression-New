@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group":"book",
+  "key": {
+    "A": {"item":"nyagibits_bytes:wool_yarn"},
+    "B": {"tag":"minecraft:wooden_slabs"}
+  },
+  "pattern": [
+    "AAA",
+    "BBB"
+  ],
+  "result": {
+    "count": 8,
+    "item": "quark:white_stool"
+  }
+}

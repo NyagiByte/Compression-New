@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"nyagibits_bytes:wool_scoured"},
+      "B": {"tag":"minecraft:wooden_fences"}
+    },
+    "pattern": [
+      "ABA"
+    ],
+    "result": {
+      "count": 4,
+      "item": "architects_palette:spool"
+  }
+  }
