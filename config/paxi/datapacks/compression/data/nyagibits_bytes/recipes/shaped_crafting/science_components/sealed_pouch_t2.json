@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"immersiveengineering:hemp_fiber"},
+      "B": {"tag":"forge:string_group"},
+      "C": {"item":"minecraft:paper"},
+      "D": {"item":"immersiveengineering:ersatz_leather"}
+    },
+    "pattern": [
+      "ACA",
+      "BDB",
+      "ACA"
+    ],
+    "result": {
+        "count": 32,
+        "item": "nyagibits_bytes:sealed_pouch"}
+  }
