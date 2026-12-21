@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+      "A": {"item":"nyagibits_bytes:livisite_slate"},
+      "B": {"item":"botania:livingwood_fence"},
+      "C": {"item":"botania:root"}
+    },
+    "pattern": [
+      "ABA",
+      "BCB",
+      "ABA"
+    ],
+    "result": {
+        "count": 4,
+        "item": "nyagibits_bytes:living_frame"
+    }
+  }
