@@ -17319,7 +17319,13 @@
         "nyagibits_bytes:wool_scoured",
         "createfactorycontroller:cut_amethyst",
         "createfactorycontroller:arithmetic_tube",
-        "createfactorycontroller:factory_controller"
+        "createfactorycontroller:factory_controller",
+        "createmoremachines:brass_mechanical_press",
+        "createmoremachines:brass_mechanical_mixer",
+        "createmoremachines:brass_deployer",
+        "createmoremachines:brass_spout",
+        "createmoremachines:brass_depot",
+        "createmoremachines:brass_basin"
 
     ]
   }

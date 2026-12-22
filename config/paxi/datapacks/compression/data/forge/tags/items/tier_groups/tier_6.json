@@ -325,6 +325,12 @@
         "megacells:portable_fluid_cell_64m",
         "megacells:portable_chemical_cell_256m",
         "megacells:portable_chemical_cell_64m",
-        "megacells:mega_mana_cell_housing"
+        "megacells:mega_mana_cell_housing",
+        "createmoremachines:beyond_mechanical_press",
+        "createmoremachines:beyond_mechanical_mixer",
+        "createmoremachines:beyond_deployer",
+        "createmoremachines:beyond_spout",
+        "createmoremachines:beyond_depot",
+        "createmoremachines:beyond_basin"
     ]
   }

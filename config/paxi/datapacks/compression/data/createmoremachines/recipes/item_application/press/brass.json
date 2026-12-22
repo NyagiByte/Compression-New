@@ -1,0 +1,16 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {
+      "item": "create:mechanical_press"
+    },
+    {
+      "item": "pneumaticcraft:compressed_iron_block"
+    }
+  ],
+  "results": [
+    {
+      "item": "createmoremachines:brass_mechanical_press"
+    }
+  ]
+}

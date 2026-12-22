@@ -1,0 +1,16 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {
+      "item": "create:deployer"
+    },
+    {
+      "item": "constructionwand:iron_wand"
+    }
+  ],
+  "results": [
+    {
+      "item": "createmoremachines:brass_deployer"
+    }
+  ]
+}

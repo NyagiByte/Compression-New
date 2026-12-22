@@ -1,0 +1,27 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "createmoremachines:netherite_casing",
+            "createmoremachines:end_casing",
+            "createmoremachines:beyond_casing",
+            "createmoremachines:netherite_alloy",
+            "createmoremachines:end_alloy",
+            "createmoremachines:beyond_alloy",
+            "createmoremachines:netherite_alloy_sheet",
+            "createmoremachines:end_alloy_sheet",
+            "createmoremachines:beyond_alloy_sheet",
+            "createmoremachines:binder_bucket",
+            "createmoremachines:pure_water_bucket",
+            "createmoremachines:netherite_alloy_block",
+            "createmoremachines:end_alloy_block",
+            "createmoremachines:beyond_alloy_block",
+            "createmoremachines:creative_mechanical_press",
+            "createmoremachines:creative_mechanical_mixer",
+            "createmoremachines:creative_deployer",
+            "createmoremachines:creative_spout",
+            "createmoremachines:creative_depot",
+            "createmoremachines:creative_basin"
+        ]
+    }
+]

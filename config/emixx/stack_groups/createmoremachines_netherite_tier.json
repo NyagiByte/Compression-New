@@ -1,0 +1,13 @@
+{
+  "id": "createmoremachines:netherite_machines",
+  "type": "emixx:group",
+  "contents": [
+    "createmoremachines:netherite_mechanical_press",
+    "createmoremachines:netherite_mechanical_mixer",
+    "createmoremachines:netherite_deployer",
+    "createmoremachines:netherite_spout",
+    "createmoremachines:netherite_depot",
+    "createmoremachines:netherite_basin"
+  ],
+  "enabled": true
+}

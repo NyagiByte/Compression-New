@@ -903,6 +903,12 @@
         "echovoids:acid_clump_item",
         "echovoids:levitation_cloud",
         "echovoids:sparkling_levitation_cloud",
-        "echovoids:shulker_shooter"
+        "echovoids:shulker_shooter",
+        "createmoremachines:end_mechanical_press",
+        "createmoremachines:end_mechanical_mixer",
+        "createmoremachines:end_deployer",
+        "createmoremachines:end_spout",
+        "createmoremachines:end_depot",
+        "createmoremachines:end_basin"
     ]
   }

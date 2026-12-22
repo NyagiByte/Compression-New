@@ -1,0 +1,13 @@
+{
+  "id": "createmoremachines:beyond_machines",
+  "type": "emixx:group",
+  "contents": [
+    "createmoremachines:beyond_mechanical_press",
+    "createmoremachines:beyond_mechanical_mixer",
+    "createmoremachines:beyond_deployer",
+    "createmoremachines:beyond_spout",
+    "createmoremachines:beyond_depot",
+    "createmoremachines:beyond_basin"
+  ],
+  "enabled": true
+}

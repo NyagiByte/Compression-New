@@ -1482,6 +1482,12 @@
         "mekanism:deepslate_uranium_ore",
         "industrialhellscape:vaporwave_cassette",
         "nuclearcraft:uranium_deepslate_ore",
-        "nuclearcraft:uranium_ore"
+        "nuclearcraft:uranium_ore",
+        "createmoremachines:netherite_mechanical_press",
+        "createmoremachines:netherite_mechanical_mixer",
+        "createmoremachines:netherite_deployer",
+        "createmoremachines:netherite_spout",
+        "createmoremachines:netherite_depot",
+        "createmoremachines:netherite_basin"
     ]
   }

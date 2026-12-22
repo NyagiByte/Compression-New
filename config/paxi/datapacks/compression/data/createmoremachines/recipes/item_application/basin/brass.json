@@ -1,0 +1,16 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {
+      "item": "create:basin"
+    },
+    {
+      "item": "mekanism:basic_fluid_tank"
+    }
+  ],
+  "results": [
+    {
+      "item": "createmoremachines:brass_basin"
+    }
+  ]
+}
