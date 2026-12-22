@@ -1,0 +1,9 @@
+
+[patches]
+	#The Stock Keeper resolves recipe ingredient amounts in batches, fixing a freeze with huge or
+	#infinite stock.
+	fastIngredientResolve = true
+	#The Stock Keeper's craftable amount saturates instead of overflowing to a negative number with
+	#huge or infinite stock.
+	maxCraftableOverflow = true
+

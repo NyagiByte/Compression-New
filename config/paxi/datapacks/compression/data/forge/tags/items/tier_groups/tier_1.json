@@ -4783,6 +4783,7 @@
         "nyagibits_bytes:digested_lunite",
         "nyagibits_bytes:digested_talc_rosy",
         "nyagibits_bytes:wool_carded",
-        "nyagibits_bytes:wool_yarn"
+        "nyagibits_bytes:wool_yarn",
+        "createfactorycontroller:controller_remote"
     ]
   }

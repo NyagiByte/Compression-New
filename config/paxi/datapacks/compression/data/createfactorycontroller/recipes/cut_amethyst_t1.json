@@ -1,0 +1,13 @@
+{
+    "type": "pneumaticcraft:explosion_crafting",
+    "input": {
+      "item": "minecraft:amethyst_cluster"
+    },
+    "loss_rate": 25,
+    "results": [
+      {
+        "count": 8,
+        "item": "createfactorycontroller:cut_amethyst"
+      }
+    ]
+  }

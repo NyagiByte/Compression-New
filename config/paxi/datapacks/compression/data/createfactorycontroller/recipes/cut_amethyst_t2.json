@@ -1,0 +1,13 @@
+{
+    "type": "pneumaticcraft:explosion_crafting",
+    "input": {
+      "item": "minecraft:budding_amethyst"
+    },
+    "loss_rate": 5,
+    "results": [
+      {
+        "count": 24,
+        "item": "createfactorycontroller:cut_amethyst"
+      }
+    ]
+  }

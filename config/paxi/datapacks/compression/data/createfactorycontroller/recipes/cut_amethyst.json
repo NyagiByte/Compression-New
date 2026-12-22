@@ -1,0 +1,12 @@
+{
+    "type": "pneumaticcraft:explosion_crafting",
+    "input": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "loss_rate": 75,
+    "results": [
+      {
+        "item": "createfactorycontroller:cut_amethyst"
+      }
+    ]
+  }

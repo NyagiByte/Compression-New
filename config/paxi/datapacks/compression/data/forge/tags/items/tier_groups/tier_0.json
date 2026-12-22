@@ -17316,6 +17316,10 @@
         "biomeswevegone:white_sage",
         "biomeswevegone:winter_cyclamen",
         "minecraft:bundle",
-        "nyagibits_bytes:wool_scoured"
+        "nyagibits_bytes:wool_scoured",
+        "createfactorycontroller:cut_amethyst",
+        "createfactorycontroller:arithmetic_tube",
+        "createfactorycontroller:factory_controller"
+
     ]
   }

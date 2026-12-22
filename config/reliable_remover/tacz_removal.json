@@ -5,7 +5,8 @@
             "tacz:ammo_storage",
             "tacz:ammo_storage_gold",
             "tacz:workbench_c",
-            "tacz:workbench_b"
+            "tacz:workbench_b",
+            "ammo_supply_box:upgrade_core"
         ]
     }
 ]

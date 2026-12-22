@@ -1,0 +1,43 @@
+{
+    "type": "create:sequenced_assembly",
+    "ingredient": {"item": "create:electron_tube"},
+    "loops": 1,
+    "results": [
+      {"item": "createfactorycontroller:arithmetic_tube"}
+    ],
+    "sequence": [
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "create:electron_tube"
+          },
+          {
+            "item": "createfactorycontroller:cut_amethyst"
+          }  
+        ],
+        "results": [
+          {
+            "item": "create:electron_tube"
+        }
+        ]
+      },
+      {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "create:electron_tube"
+          },
+          {
+            "item": "ae2:quartz_glass"
+          }  
+        ],
+        "results": [
+          {
+            "item": "create:electron_tube"
+        }
+        ]
+      }
+    ],
+    "transitionalItem": {"item": "create:electron_tube"}
+  }
