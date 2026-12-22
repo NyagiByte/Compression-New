@@ -24,7 +24,7 @@
         "item": "create:package_frogport"
       },
       "H": {
-        "item": "create:factory_gauge"
+        "item": "createfactorycontroller:factory_controller"
       },
       "I": {
         "item": "nyagibits_bytes:lab_notebook_with_crude_entropy_data"
@@ -33,7 +33,7 @@
         "item": "nyagibits_bytes:lab_notebook_with_crude_statics_data"
       },
       "K": {
-        "item": "create:stock_ticker"
+        "item": "create:extendo_grip"
       },
       "L": {
         "item": "ae2:tiny_tnt"
