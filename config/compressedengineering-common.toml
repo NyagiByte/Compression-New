@@ -1,5 +1,5 @@
 
-["Compressed Engineering Config"]
+["Compressed Engineering Main Config"]
 	#A list of multipliers on the fuel duration in the Improved Blast Furnace, in order of 'No preheater', 'One preheater' and 'Two preheaters' Higher values means the fuel lasts longer.
 	"IBF Fuel Efficiency" = [1.0, 1.0, 1.0]
 	#List of multipliers for the speed of the Improved Blast Furnace, in order of 'No preheater', 'One preheater' and 'Two preheaters'
@@ -11,7 +11,28 @@
 	#Enable bypassing some restrictions in order to allow having more than one stack of an input in blueprint recipes. This config is here as a failsafe should something break.
 	"Enable Oversized Blueprint Crafting Recipes" = true
 	#Disable the automatically created recycling recipes for the arc furnace.
-	"Wipe Arc Furnace Recycling Recipes" = true
-	#Whether to forcibly turn off external heaters that aren't connected to anything. This is for a particulatly niche usecase, so it is disabled by default.
-	"Turn Off Idle External Heaters" = true
+	"Wipe Arc Furnace Recycling Recipes" = false
+	#Whether to forcibly turn off external heaters that aren't connected to anything. This is for a particularly niche usecase, so it is disabled by default.
+	"Turn Off Idle External Heaters" = false
+
+#These configs only apply if you have Immersive Petroleum installed. If not, they can be ignored.
+["Immersive Petroleum Specific Configs"]
+	#How many runs of a recipe should a coking chamber hold. This is not the actual stack amount of items, with the default of 64, a recipe that takes 4 of an item will accept 256 of it.
+	#Range: > 1
+	"Coking Chamber Recipe Capacity" = 64
+	#How much fluid, in millibuckets, should a coking chamber be able to hold. It should be enough to fit the largest fluid input or output, multiplied by the max recipe capacity in order to avoid coker lockups
+	#Range: > 1
+	"Coking Chamber Fluid Capacity" = 1280000
+	#The size of the input tank of the coker, in millibuckets. It should be able to fit the largest recipe input all at once.
+	#Range: > 1
+	"Coker Input Tank Capacity" = 64000
+	#The size of the output tank of the coker, in millibuckets. Unlike the input, this one can be smaller, as it fills up gradually. Still, they should probably match.
+	#Range: > 1
+	"Coker Output Tank Capacity" = 64000
+	#The speed at which the coking chamber drains to the output, in millibuckets per tick. If raising the fluid capacity, this should also be raised to avoid gregtech-tier waiting times on the draining step
+	#Range: > 1
+	"Coker Draining Rate" = 512
+	#The speed at which the coking chamber removes the flushing fluid, in millibuckets per tick. If raising the fluid capacity, this should also be raised to avoid gregtech-tier waiting times on the draining step
+	#Range: > 1
+	"Coker Flushing Rate" = 512
 
