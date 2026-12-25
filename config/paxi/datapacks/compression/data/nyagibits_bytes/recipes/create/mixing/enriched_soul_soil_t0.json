@@ -1,0 +1,21 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+      {
+        "item": "minecraft:soul_sand"
+      },
+      {
+        "item": "farmersdelight:rich_soil"
+      }
+    ],
+    "results": [
+      {
+        "count": 1,
+        "item": "nyagibits_bytes:enriched_soul_soil"
+      },
+      {
+        "count": 1,
+        "item": "minecraft:sand"
+      }
+    ]
+  }
