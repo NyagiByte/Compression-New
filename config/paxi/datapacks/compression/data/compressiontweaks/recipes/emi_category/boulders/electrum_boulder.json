@@ -1,0 +1,67 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "boulders",
+    "background": {"path": "compressiontweaks:textures/gui/emi_boulders.png"},
+    "width": 180,
+    "height": 140,
+    "slot_arrays": [
+        {
+            "x": 90,
+            "y": 23,
+            "ingredients":[
+                { "item": "minecraft:gold_ore", "tooltips":[{"emi.boulders.yield": "501"}] },
+                { "item": "minecraft:raw_gold" },
+                { "item": "thermal:silver_ore", "tooltips":[{"emi.boulders.yield": "163"}] },
+                { "item": "thermal:raw_silver_block", "tooltips":[{"emi.boulders.yield": "65"}] },
+                { "item": "thermal:raw_silver" }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 56,
+            "ingredients":[
+                { "item": "nyagibits_bytes:conglomerate_electrum_ore", "tooltips":[{"emi.boulders.yield": "508"},{"emi.boulders.yield_conglomerate": "4"}] },
+                { "item": "nyagibits_bytes:dense_conglomerate_electrum_ore", "tooltips":[{"emi.boulders.yield": "402"},{"emi.boulders.yield_conglomerate": "16"}] },
+                { "item": "nyagibits_bytes:hyper_conglomerate_electrum_ore", "tooltips":[{"emi.boulders.yield": "387"},{"emi.boulders.yield_conglomerate": "64"}] },
+                { "item": "nyagibits_bytes:tectonic_conglomerate_electrum_ore", "tooltips":[{"emi.boulders.yield": "307"},{"emi.boulders.yield_conglomerate": "256"}] },
+                { "item": "nyagibits_bytes:core_conglomerate_electrum_ore", "tooltips":[{"emi.boulders.yield": "64"}, "emi.boulders.yield_conglomerate_core"] }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 89,
+            "ingredients":[
+                {"item": "nyagibits_bytes:raw_electrum"},
+                {"item": "nyagibits_bytes:raw_kustelite_electrum"},
+                {"item": "nyagibits_bytes:native_cluster"},
+                {"item": "nyagibits_bytes:raw_argentite"},
+                {"item": "nyagibits_bytes:raw_chlorargyrite"},
+                {"item": "nyagibits_bytes:raw_polybasite"},
+                {"item": "nyagibits_bytes:raw_proustite"},
+                {"item": "nyagibits_bytes:alluvial_slush"}
+            ]
+        },
+        {
+            "x": 90,
+            "y": 122,
+            "ingredients":[
+                {"item": "minecraft:calcite", "tooltips":[{"emi.boulders.yield": "542"}]},
+                {"item": "minecraft:diorite", "tooltips":[{"emi.boulders.yield": "460"}]},
+                {"item": "biomeswevegone:blue_sand", "tooltips":[{"emi.boulders.yield": "323"}]},
+                {"item": "biomeswevegone:white_sand", "tooltips":[{"emi.boulders.yield": "472"}]},
+                {"item": "minecraft:dead_brain_coral_block", "tooltips":[{"emi.boulders.yield": "22"}]},
+                {"item": "minecraft:dead_bubble_coral_block", "tooltips":[{"emi.boulders.yield": "46"}]},
+                {"item": "minecraft:dead_fire_coral_block", "tooltips":[{"emi.boulders.yield": "76"}]},
+                {"item": "minecraft:dead_tube_coral_block", "tooltips":[{"emi.boulders.yield": "2"}]},
+                {"fluid": "nuclearcraft:aqua_regia_acid", "amount": 130000, "tooltips":[{"emi.boulders.yield": "130B"}]}
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 90, "y": 1, "text": "emi.boulders.electrum_boulder", "shadow": false},
+        { "x": 90, "y": 13, "text": "emi.boulders.ores", "tooltip": "emi.boulders.info.ores", "shadow": false},
+        { "x": 90, "y": 46, "text": "emi.boulders.conglomerates", "tooltip": "emi.boulders.info.conglomerates", "shadow": false},
+        { "x": 90, "y": 79, "text": "emi.boulders.primaries", "tooltip": "emi.boulders.info.primaries", "shadow": false},
+        { "x": 90, "y": 112, "text": "emi.boulders.secondaries", "tooltip": "emi.boulders.info.secondaries", "shadow": false}
+    ]
+}

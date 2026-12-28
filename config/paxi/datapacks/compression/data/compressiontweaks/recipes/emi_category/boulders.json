@@ -1,0 +1,7 @@
+{
+    "type": "compressiontweaks:emi_category",
+    "category": "boulders",
+    "icon": {
+        "item": "nyagibits_bytes:core_conglomerate_redstone_ore"
+    }
+}

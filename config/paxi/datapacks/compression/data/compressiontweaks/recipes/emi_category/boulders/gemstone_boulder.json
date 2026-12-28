@@ -1,0 +1,67 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "boulders",
+    "background": {"path": "compressiontweaks:textures/gui/emi_boulders.png"},
+    "width": 180,
+    "height": 140,
+    "slot_arrays": [
+        {
+            "x": 90,
+            "y": 23,
+            "ingredients":[
+                { "item": "minecraft:emerald_ore", "tooltips":[{"emi.boulders.yield": "115"}] },
+                { "item": "minecraft:deepslate_emerald_ore", "tooltips":[{"emi.boulders.yield": "46"}] },
+                { "item": "minecraft:emerald" },
+                { "item": "minecraft:diamond_ore", "tooltips":[{"emi.boulders.yield": "165"}] },
+                { "item": "minecraft:deepslate_diamond_ore", "tooltips":[{"emi.boulders.yield": "44"}] },
+                { "item": "minecraft:diamond" },
+                { "item": "minecraft:lapis_ore", "tooltips":[{"emi.boulders.yield": "423"}] },
+                { "item": "minecraft:deepslate_lapis_ore", "tooltips":[{"emi.boulders.yield": "150"}] },
+                { "item": "minecraft:lapis_lazuli" }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 56,
+            "ingredients":[
+                { "item": "nyagibits_bytes:conglomerate_gemstones_ore", "tooltips":[{"emi.boulders.yield": "592"},{"emi.boulders.yield_conglomerate": "4"}] },
+                { "item": "nyagibits_bytes:dense_conglomerate_gemstones_ore", "tooltips":[{"emi.boulders.yield": "361"},{"emi.boulders.yield_conglomerate": "16"}] },
+                { "item": "nyagibits_bytes:hyper_conglomerate_gemstones_ore", "tooltips":[{"emi.boulders.yield": "233"},{"emi.boulders.yield_conglomerate": "64"}] },
+                { "item": "nyagibits_bytes:tectonic_conglomerate_gemstones_ore", "tooltips":[{"emi.boulders.yield": "189"},{"emi.boulders.yield_conglomerate": "256"}] },
+                { "item": "nyagibits_bytes:core_conglomerate_gemstones_ore", "tooltips":[{"emi.boulders.yield": "64"}, "emi.boulders.yield_conglomerate_core"] }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 89,
+            "ingredients":[
+                {"item": "nyagibits_bytes:raw_lapis_lazuli"},
+                {"item": "nyagibits_bytes:raw_lazurite"},
+                {"item": "nyagibits_bytes:raw_kimberlite"},
+                {"item": "nyagibits_bytes:raw_lamproite"},
+                {"item": "nyagibits_bytes:raw_prime_beryllic_cluster"},
+                {"item": "nyagibits_bytes:raw_chalcogenide_crystal_cluster"},
+                {"item": "nyagibits_bytes:raw_fluorite"},
+                {"item": "nyagibits_bytes:raw_salt_cluster"}
+            ]
+        },
+        {
+            "x": 90,
+            "y": 122,
+            "ingredients":[
+                {"item": "minecraft:snow_block", "tooltips":[{"emi.boulders.yield": "198"}]},
+                {"item": "minecraft:packed_ice", "tooltips":[{"emi.boulders.yield": "893"}]},
+                {"item": "minecraft:blue_ice", "tooltips":[{"emi.boulders.yield": "295"}]},
+                {"item": "minecraft:powder_snow_bucket", "tooltips":[{"emi.boulders.yield": "201"}]},
+                {"fluid": "nuclearcraft:cryotheum", "amount": 107000, "tooltips":[{"emi.boulders.yield": "107B"}]}
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 90, "y": 1, "text": "emi.boulders.gemstones_boulder", "shadow": false},
+        { "x": 90, "y": 13, "text": "emi.boulders.ores", "tooltip": "emi.boulders.info.ores", "shadow": false},
+        { "x": 90, "y": 46, "text": "emi.boulders.conglomerates", "tooltip": "emi.boulders.info.conglomerates", "shadow": false},
+        { "x": 90, "y": 79, "text": "emi.boulders.primaries", "tooltip": "emi.boulders.info.primaries", "shadow": false},
+        { "x": 90, "y": 112, "text": "emi.boulders.secondaries", "tooltip": "emi.boulders.info.secondaries", "shadow": false}
+    ]
+}

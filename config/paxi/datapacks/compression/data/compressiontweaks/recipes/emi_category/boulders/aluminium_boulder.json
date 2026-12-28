@@ -1,0 +1,65 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "boulders",
+    "background": {"path": "compressiontweaks:textures/gui/emi_boulders.png"},
+    "width": 180,
+    "height": 140,
+    "slot_arrays": [
+        {
+            "x": 90,
+            "y": 23,
+            "ingredients":[
+                { "item": "immersiveengineering:ore_aluminum", "tooltips":[{"emi.boulders.yield": "278"}] },
+                { "item": "immersiveengineering:deepslate_ore_aluminum", "tooltips":[{"emi.boulders.yield": "207"}] },
+                { "item": "immersiveengineering:raw_block_aluminum", "tooltips":[{"emi.boulders.yield": "31"}] },
+                { "item": "immersiveengineering:raw_aluminum"}
+            ]
+        },
+        {
+            "x": 90,
+            "y": 56,
+            "ingredients":[
+                { "item": "nyagibits_bytes:conglomerate_bauxite_ore", "tooltips":[{"emi.boulders.yield": "278"},{"emi.boulders.yield_conglomerate": "4"}] },
+                { "item": "nyagibits_bytes:dense_conglomerate_bauxite_ore", "tooltips":[{"emi.boulders.yield": "345"},{"emi.boulders.yield_conglomerate": "16"}] },
+                { "item": "nyagibits_bytes:hyper_conglomerate_bauxite_ore", "tooltips":[{"emi.boulders.yield": "417"},{"emi.boulders.yield_conglomerate": "64"}] },
+                { "item": "nyagibits_bytes:tectonic_conglomerate_bauxite_ore", "tooltips":[{"emi.boulders.yield": "265"},{"emi.boulders.yield_conglomerate": "256"}] },
+                { "item": "nyagibits_bytes:core_conglomerate_bauxite_ore", "tooltips":[{"emi.boulders.yield": "64"}, "emi.boulders.yield_conglomerate_core"] }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 89,
+            "ingredients":[
+                {"item": "nyagibits_bytes:raw_clustered_beryl"},
+                {"item": "nyagibits_bytes:raw_cryolite"},
+                {"item": "nyagibits_bytes:raw_turquoise"},
+                {"item": "nyagibits_bytes:raw_garnet_slush"},
+                {"item": "nyagibits_bytes:raw_native_aluminum"},
+                {"item": "nyagibits_bytes:raw_feldspar"},
+                {"item": "nyagibits_bytes:raw_spinel"},
+                {"item": "nyagibits_bytes:raw_bauxite"}
+            ]
+        },
+        {
+            "x": 90,
+            "y": 122,
+            "ingredients":[
+                {"item": "minecraft:brown_mushroom_block", "tooltips":[{"emi.boulders.yield": "67"}]},
+                {"item": "minecraft:red_mushroom_block", "tooltips":[{"emi.boulders.yield": "300"}]},
+                {"item": "biomeswevegone:weeping_milkcap_mushroom_block", "tooltips":[{"emi.boulders.yield": "294"}]},
+                {"item": "minecraft:mushroom_stem", "tooltips":[{"emi.boulders.yield": "106"}]},
+                {"item": "minecraft:crimson_fungus", "tooltips":[{"emi.boulders.yield": "6"}]},
+                {"item": "minecraft:crimson_nylium", "tooltips":[{"emi.boulders.yield": "155"}]},
+                {"item": "minecraft:weeping_vines", "tooltips":[{"emi.boulders.yield": "84"}]},
+                {"fluid": "chemlib:sulfuric_acid_fluid", "amount": 45000, "tooltips":[{"emi.boulders.yield": "45B"}]}
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 90, "y": 1, "text": "emi.boulders.aluminum_boulder", "shadow": false},
+        { "x": 90, "y": 13, "text": "emi.boulders.ores", "tooltip": "emi.boulders.info.ores", "shadow": false},
+        { "x": 90, "y": 46, "text": "emi.boulders.conglomerates", "tooltip": "emi.boulders.info.conglomerates", "shadow": false},
+        { "x": 90, "y": 79, "text": "emi.boulders.primaries", "tooltip": "emi.boulders.info.primaries", "shadow": false},
+        { "x": 90, "y": 112, "text": "emi.boulders.secondaries", "tooltip": "emi.boulders.info.secondaries", "shadow": false}
+    ]
+}

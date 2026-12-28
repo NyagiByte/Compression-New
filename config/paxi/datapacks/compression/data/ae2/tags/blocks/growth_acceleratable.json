@@ -9,6 +9,7 @@
         "farmersdelight:rich_soil_farmland",
         "supplementaries:planter",
         "minecraft:pointed_dripstone",
-        "immersiveengineering:slag_gravel"
+        "immersiveengineering:slag_gravel",
+        "nyagibits_bytes:enriched_soul_soil"
     ]
   }

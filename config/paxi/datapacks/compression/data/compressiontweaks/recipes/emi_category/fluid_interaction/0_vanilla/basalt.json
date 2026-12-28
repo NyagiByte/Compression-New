@@ -1,0 +1,45 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "fluid_interaction",
+    "width": 108,
+    "height": 40,
+    "background": {"path": "compressiontweaks:textures/gui/emi_fluid_interaction.png", "height": 20},
+    "basic_slots": [
+        {
+            "x":1,
+            "y":1,
+            "ingredient":{
+                "fluid": "minecraft:lava",
+                "amount": 1000
+            },
+            "is_output": false,
+            "tooltips": ["emi.fluid_interaction.flowing"]
+        },
+        {
+            "x":91,
+            "y":1,
+            "ingredient":{
+                "item": "minecraft:blue_ice"
+            },
+            "is_output": false,
+            "tooltips": ["emi.fluid_interaction.basalt.blue_ice"]
+        },
+        {
+            "x":45,
+            "y":20,
+            "ingredient":{
+                "item": "minecraft:soul_soil"
+            },
+            "is_output": false,
+            "tooltips": ["emi.fluid_interaction.basalt.soul_soil"]
+        },
+        {
+            "x":45,
+            "y":1,
+            "ingredient":{
+                "item": "minecraft:basalt"
+            },
+            "is_output": true
+        }
+    ]
+}

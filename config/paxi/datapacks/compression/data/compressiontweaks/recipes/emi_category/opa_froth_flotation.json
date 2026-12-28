@@ -1,0 +1,10 @@
+{
+    "type": "compressiontweaks:emi_category",
+    "category": "opa_froth_flotation",
+    "icon": {
+        "item": "nyagibits_bytes:sample_opa_1214"
+    },
+    "workstation":{
+        "item": "nyagibits_bytes:sample_opa_1214"
+    }
+}

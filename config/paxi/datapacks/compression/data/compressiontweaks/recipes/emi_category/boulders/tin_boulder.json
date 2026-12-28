@@ -1,0 +1,62 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "boulders",
+    "background": {"path": "compressiontweaks:textures/gui/emi_boulders.png"},
+    "width": 180,
+    "height": 140,
+    "slot_arrays": [
+        {
+            "x": 90,
+            "y": 23,
+            "ingredients":[
+                { "item": "thermal:tin_ore", "tooltips":[{"emi.boulders.yield": "918"}] },
+                { "item": "thermal:raw_tin" }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 56,
+            "ingredients":[
+                { "item": "nyagibits_bytes:conglomerate_tin_ore", "tooltips":[{"emi.boulders.yield": "536"},{"emi.boulders.yield_conglomerate": "4"}] },
+                { "item": "nyagibits_bytes:dense_conglomerate_tin_ore", "tooltips":[{"emi.boulders.yield": "440"},{"emi.boulders.yield_conglomerate": "16"}] },
+                { "item": "nyagibits_bytes:hyper_conglomerate_tin_ore", "tooltips":[{"emi.boulders.yield": "280"},{"emi.boulders.yield_conglomerate": "64"}] },
+                { "item": "nyagibits_bytes:tectonic_conglomerate_tin_ore", "tooltips":[{"emi.boulders.yield": "196"},{"emi.boulders.yield_conglomerate": "256"}] },
+                { "item": "nyagibits_bytes:core_conglomerate_tin_ore", "tooltips":[{"emi.boulders.yield": "64"}, "emi.boulders.yield_conglomerate_core"] }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 89,
+            "ingredients":[
+                {"item": "nyagibits_bytes:raw_cassiterite"},
+                {"item": "nyagibits_bytes:raw_franckeite"},
+                {"item": "nyagibits_bytes:raw_cylindrite"},
+                {"item": "nyagibits_bytes:raw_teallite"},
+                {"item": "nyagibits_bytes:raw_canfieldite"},
+                {"item": "nyagibits_bytes:raw_stannite"},
+                {"item": "nyagibits_bytes:raw_brannerite"},
+                {"item": "nyagibits_bytes:raw_orthoclase"}
+            ]
+        },
+        {
+            "x": 90,
+            "y": 122,
+            "ingredients":[
+                {"item": "minecraft:bamboo", "tooltips":[{"emi.boulders.yield": "14"}]},
+                {"item": "minecraft:cocoa_beans", "tooltips":[{"emi.boulders.yield": "5"}]},
+                {"item": "minecraft:melon", "tooltips":[{"emi.boulders.yield": "11"}]},
+                {"item": "minecraft:pumpkin", "tooltips":[{"emi.boulders.yield": "12"}]},
+                {"item": "minecraft:sugar_cane", "tooltips":[{"emi.boulders.yield": "21"}]},
+                {"item": "minecraft:vine", "tooltips":[{"emi.boulders.yield": "84"}]},
+                {"item": "botania:vivid_grass", "tooltips":[{"emi.boulders.yield": "44"}]}
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 90, "y": 1, "text": "emi.boulders.tin_boulder", "shadow": false},
+        { "x": 90, "y": 13, "text": "emi.boulders.ores", "tooltip": "emi.boulders.info.ores", "shadow": false},
+        { "x": 90, "y": 46, "text": "emi.boulders.conglomerates", "tooltip": "emi.boulders.info.conglomerates", "shadow": false},
+        { "x": 90, "y": 79, "text": "emi.boulders.primaries", "tooltip": "emi.boulders.info.primaries", "shadow": false},
+        { "x": 90, "y": 112, "text": "emi.boulders.secondaries", "tooltip": "emi.boulders.info.secondaries", "shadow": false}
+    ]
+}

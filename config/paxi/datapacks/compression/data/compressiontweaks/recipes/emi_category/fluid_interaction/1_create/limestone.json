@@ -1,0 +1,37 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "fluid_interaction",
+    "width": 108,
+    "height": 20,
+    "background": {"path": "compressiontweaks:textures/gui/emi_fluid_interaction.png"},
+    "basic_slots": [
+        {
+            "x":1,
+            "y":1,
+            "ingredient":{
+                "fluid": "create:honey",
+                "amount": 1000
+            },
+            "is_output": false,
+            "tooltips": ["emi.fluid_interaction.flowing"]
+        },
+        {
+            "x":91,
+            "y":1,
+            "ingredient":{
+                "fluid": "minecraft:lava",
+                "amount": 1000
+            },
+            "is_output": true,
+            "tooltips": ["emi.fluid_interaction.flowing"]
+        },
+        {
+            "x":45,
+            "y":1,
+            "ingredient":{
+                "item": "create:limestone"
+            },
+            "is_output": true
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "recrystallization",
+    "width": 90,
+    "height": 20,
+    "background": {"path": "compressiontweaks:textures/gui/emi_recrystallization.png"},
+    "basic_slots": [
+        {
+            "x":1,
+            "y":1,
+            "ingredient":{
+                "fluid": "nyagibits_bytes:slack_wax_fluid",
+                "amount": 1000
+            },
+            "is_output": false,
+            "tooltips":["emi.recrystallization.input"]
+        },
+        {
+            "x":73,
+            "y":1,
+            "ingredient":{
+                "item": "nyagibits_bytes:slack_wax_separated"
+            },
+            "is_output": true,
+            "tooltips": ["emi.recrystallization.output_item"]
+        },
+        {
+            "x":55,
+            "y":1,
+            "ingredient":{
+                "fluid": "nyagibits_bytes:residue_wax_unrefined_fluid",
+                "amount": 1000
+            },
+            "is_output": true,
+            "tooltips": ["emi.recrystallization.output_block"]
+        }
+    ]
+}

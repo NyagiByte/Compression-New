@@ -1,0 +1,26 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "boulders",
+    "background": {
+        "path": "compressiontweaks:textures/gui/boulders/tin.png",
+        "pos_x": 0, "pos_y":33, "width": 128, "height": 128, "r_width": 640, "r_height": 640, "tex_width": 640, "tex_height": 640
+    },
+    "width": 128,
+    "height": 160,
+    "slot_arrays": [
+        {
+            "x": 64,
+            "y": 12,
+            "ingredients":[
+                { "item": "nyagibits_bytes:conglomerate_tin_ore", "tooltips":["emi.boulders.preview.conglomerate"] },
+                { "item": "nyagibits_bytes:dense_conglomerate_tin_ore", "tooltips":["emi.boulders.preview.conglomerate"] },
+                { "item": "nyagibits_bytes:hyper_conglomerate_tin_ore", "tooltips":["emi.boulders.preview.conglomerate"] },
+                { "item": "nyagibits_bytes:tectonic_conglomerate_tin_ore", "tooltips":["emi.boulders.preview.conglomerate"] },
+                { "item": "nyagibits_bytes:core_conglomerate_tin_ore", "tooltips":["emi.boulders.preview.conglomerate"] }
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 64, "y": 1, "text": "emi.boulders.tin_boulder", "shadow": false}
+    ]
+}

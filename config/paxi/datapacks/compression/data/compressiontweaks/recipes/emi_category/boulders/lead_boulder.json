@@ -1,0 +1,61 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "boulders",
+    "background": {"path": "compressiontweaks:textures/gui/emi_boulders.png"},
+    "width": 180,
+    "height": 140,
+    "slot_arrays": [
+        {
+            "x": 90,
+            "y": 23,
+            "ingredients":[
+                { "item": "thermal:lead_ore", "tooltips":[{"emi.boulders.yield": "538"}] },
+                { "item": "thermal:deepslate_lead_ore", "tooltips":[{"emi.boulders.yield": "82"}] },
+                { "item": "thermal:raw_lead_block", "tooltips":[{"emi.boulders.yield": "30"}] },
+                { "item": "thermal:raw_lead" }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 56,
+            "ingredients":[
+                { "item": "nyagibits_bytes:conglomerate_lead_ore", "tooltips":[{"emi.boulders.yield": "459"},{"emi.boulders.yield_conglomerate": "4"}] },
+                { "item": "nyagibits_bytes:dense_conglomerate_lead_ore", "tooltips":[{"emi.boulders.yield": "387"},{"emi.boulders.yield_conglomerate": "16"}] },
+                { "item": "nyagibits_bytes:hyper_conglomerate_lead_ore", "tooltips":[{"emi.boulders.yield": "269"},{"emi.boulders.yield_conglomerate": "64"}] },
+                { "item": "nyagibits_bytes:tectonic_conglomerate_lead_ore", "tooltips":[{"emi.boulders.yield": "197"},{"emi.boulders.yield_conglomerate": "256"}] },
+                { "item": "nyagibits_bytes:core_conglomerate_lead_ore", "tooltips":[{"emi.boulders.yield": "65"}, "emi.boulders.yield_conglomerate_core"] }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 89,
+            "ingredients":[
+                {"item": "nyagibits_bytes:raw_galena"},
+                {"item": "nyagibits_bytes:raw_lead_sulphide"},
+                {"item": "nyagibits_bytes:raw_anglesite"},
+                {"item": "nyagibits_bytes:raw_cerussite"},
+                {"item": "nyagibits_bytes:raw_mimetite"},
+                {"item": "nyagibits_bytes:raw_wulfenite"},
+                {"item": "nyagibits_bytes:raw_pyromorphite"},
+                {"item": "nyagibits_bytes:raw_vanadinite"}
+            ]
+        },
+        {
+            "x": 90,
+            "y": 122,
+            "ingredients":[
+                {"item": "minecraft:calcite", "tooltips":[{"emi.boulders.yield": "991"}]},
+                {"item": "create:cut_diorite", "tooltips":[{"emi.boulders.yield": "260"}]},
+                {"item": "biomeswevegone:white_sand", "tooltips":[{"emi.boulders.yield": "241"}]},
+                {"fluid": "chemlib:acetic_acid_fluid", "amount": 32000, "tooltips":[{"emi.boulders.yield": "32B"}]}
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 90, "y": 1, "text": "emi.boulders.lead_boulder", "shadow": false},
+        { "x": 90, "y": 13, "text": "emi.boulders.ores", "tooltip": "emi.boulders.info.ores", "shadow": false},
+        { "x": 90, "y": 46, "text": "emi.boulders.conglomerates", "tooltip": "emi.boulders.info.conglomerates", "shadow": false},
+        { "x": 90, "y": 79, "text": "emi.boulders.primaries", "tooltip": "emi.boulders.info.primaries", "shadow": false},
+        { "x": 90, "y": 112, "text": "emi.boulders.secondaries", "tooltip": "emi.boulders.info.secondaries", "shadow": false}
+    ]
+}

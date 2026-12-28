@@ -1,0 +1,60 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "boulders",
+    "background": {"path": "compressiontweaks:textures/gui/emi_boulders.png"},
+    "width": 180,
+    "height": 140,
+    "slot_arrays": [
+        {
+            "x": 90,
+            "y": 23,
+            "ingredients":[
+                { "item": "minecraft:coal_ore", "tooltips":[{"emi.boulders.yield": "394"}] },
+                { "item": "minecraft:deepslate_coal_ore", "tooltips":[{"emi.boulders.yield": "147"}] },
+                { "item": "minecraft:coal" }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 56,
+            "ingredients":[
+                { "item": "nyagibits_bytes:conglomerate_coal_ore", "tooltips":[{"emi.boulders.yield": "675"},{"emi.boulders.yield_conglomerate": "4"}] },
+                { "item": "nyagibits_bytes:dense_conglomerate_coal_ore", "tooltips":[{"emi.boulders.yield": "539"},{"emi.boulders.yield_conglomerate": "16"}] },
+                { "item": "nyagibits_bytes:hyper_conglomerate_coal_ore", "tooltips":[{"emi.boulders.yield": "350"},{"emi.boulders.yield_conglomerate": "64"}] },
+                { "item": "nyagibits_bytes:tectonic_conglomerate_coal_ore", "tooltips":[{"emi.boulders.yield": "192"},{"emi.boulders.yield_conglomerate": "256"}] },
+                { "item": "nyagibits_bytes:core_conglomerate_coal_ore", "tooltips":[{"emi.boulders.yield": "64"}, "emi.boulders.yield_conglomerate_core"] }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 89,
+            "ingredients":[
+                {"item": "nyagibits_bytes:raw_bituminous"},
+                {"item": "nyagibits_bytes:raw_subbituminous"},
+                {"item": "nyagibits_bytes:raw_cannel_coal"},
+                {"item": "nyagibits_bytes:raw_lignite"},
+                {"item": "nyagibits_bytes:raw_jet"},
+                {"item": "nyagibits_bytes:raw_graphite"},
+                {"item": "nyagibits_bytes:raw_anthracite"},
+                {"item": "nyagibits_bytes:raw_peat"}
+            ]
+        },
+        {
+            "x": 90,
+            "y": 122,
+            "ingredients":[
+                {"item": "thermal:tar_block", "tooltips":[{"emi.boulders.yield": "94"}]},
+                {"item": "minecraft:cactus", "tooltips":[{"emi.boulders.yield": "9"}]},
+                {"item": "create:limestone", "tooltips":[{"emi.boulders.yield": "328"}]},
+                {"fluid": "immersiveengineering:creosote", "amount": 35000, "tooltips":[{"emi.boulders.yield": "35B"}]}
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 90, "y": 1, "text": "emi.boulders.coal_boulder", "shadow": false},
+        { "x": 90, "y": 13, "text": "emi.boulders.ores", "tooltip": "emi.boulders.info.ores", "shadow": false},
+        { "x": 90, "y": 46, "text": "emi.boulders.conglomerates", "tooltip": "emi.boulders.info.conglomerates", "shadow": false},
+        { "x": 90, "y": 79, "text": "emi.boulders.primaries", "tooltip": "emi.boulders.info.primaries", "shadow": false},
+        { "x": 90, "y": 112, "text": "emi.boulders.secondaries", "tooltip": "emi.boulders.info.secondaries", "shadow": false}
+    ]
+}

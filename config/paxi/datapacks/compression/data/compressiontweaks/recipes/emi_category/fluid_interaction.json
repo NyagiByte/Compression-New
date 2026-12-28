@@ -1,0 +1,7 @@
+{
+    "type": "compressiontweaks:emi_category",
+    "category": "fluid_interaction",
+    "icon": {
+        "item": "yuushya:pigment_bucket"
+    }
+}

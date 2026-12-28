@@ -1,0 +1,73 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "boulders",
+    "background": {"path": "compressiontweaks:textures/gui/emi_boulders.png"},
+    "width": 180,
+    "height": 140,
+    "slot_arrays": [
+        {
+            "x": 90,
+            "y": 23,
+            "ingredients":[
+                { "item": "minecraft:nether_quartz_ore", "tooltips":[{"emi.boulders.yield": "1018"}] },
+                { "item": "minecraft:quartz" },
+                { "item": "minecraft:budding_amethyst", "tooltips":[{"emi.boulders.yield": "26"}] },
+                { "item": "minecraft:amethyst_block", "tooltips":[{"emi.boulders.yield": "128"}] },
+                { "item": "minecraft:amethyst_cluster", "tooltips":[{"emi.boulders.yield": "59"}] },
+                { "item": "minecraft:amethyst_shard" },
+                { "item": "ae2:flawless_budding_quartz", "tooltips":[{"emi.boulders.yield": "12"}] },
+                { "item": "ae2:quartz_block", "tooltips":[{"emi.boulders.yield": "74"}] },
+                { "item": "ae2:quartz_cluster", "tooltips":[{"emi.boulders.yield": "12"}] },
+                { "item": "ae2:certus_quartz_crystal" }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 56,
+            "ingredients":[
+                { "item": "nyagibits_bytes:conglomerate_quartz_ore", "tooltips":[{"emi.boulders.yield": "536"},{"emi.boulders.yield_conglomerate": "4"}] },
+                { "item": "nyagibits_bytes:dense_conglomerate_quartz_ore", "tooltips":[{"emi.boulders.yield": "492"},{"emi.boulders.yield_conglomerate": "16"}] },
+                { "item": "nyagibits_bytes:hyper_conglomerate_quartz_ore", "tooltips":[{"emi.boulders.yield": "384"},{"emi.boulders.yield_conglomerate": "64"}] },
+                { "item": "nyagibits_bytes:tectonic_conglomerate_quartz_ore", "tooltips":[{"emi.boulders.yield": "204"},{"emi.boulders.yield_conglomerate": "256"}] },
+                { "item": "nyagibits_bytes:core_conglomerate_quartz_ore", "tooltips":[{"emi.boulders.yield": "65"}, "emi.boulders.yield_conglomerate_core"] }
+            ]
+        },
+        {
+            "x": 90,
+            "y": 89,
+            "ingredients":[
+                {"item": "nyagibits_bytes:raw_meteoric_certus"},
+                {"item": "nyagibits_bytes:raw_rose_quartz"},
+                {"item": "nyagibits_bytes:raw_prasiolite"},
+                {"item": "nyagibits_bytes:raw_chalcedony"},
+                {"item": "nyagibits_bytes:raw_ametrine"},
+                {"item": "nyagibits_bytes:raw_herkimer_diamond"},
+                {"item": "nyagibits_bytes:raw_dendritic_agate"},
+                {"item": "nyagibits_bytes:raw_rutilated_quartz"}
+            ]
+        },
+        {
+            "x": 90,
+            "y": 122,
+            "ingredients":[
+                {"item": "ae2:mysterious_cube"},
+                {"item": "ae2:silicon_press"},
+                {"item": "ae2:calculation_processor_press"},
+                {"item": "ae2:logic_processor_press"},
+                {"item": "ae2:engineering_processor_press"},
+                {"item": "minecraft:calcite", "tooltips":[{"emi.boulders.yield": "128"}]},
+                {"item": "minecraft:smooth_quartz", "tooltips":[{"emi.boulders.yield": "31"}]},
+                {"item": "ae2:sky_stone_block", "tooltips":[{"emi.boulders.yield": "1060"}]},
+                {"item": "ae2:smooth_sky_stone_block", "tooltips":[{"emi.boulders.yield": "59"}]},
+                {"fluid": "minecraft:lava", "amount": 78000, "tooltips":[{"emi.boulders.yield": "78B"}]}
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 90, "y": 1, "text": "emi.boulders.quartz_boulder", "shadow": false},
+        { "x": 90, "y": 13, "text": "emi.boulders.ores", "tooltip": "emi.boulders.info.ores", "shadow": false},
+        { "x": 90, "y": 46, "text": "emi.boulders.conglomerates", "tooltip": "emi.boulders.info.conglomerates", "shadow": false},
+        { "x": 90, "y": 79, "text": "emi.boulders.primaries", "tooltip": "emi.boulders.info.primaries", "shadow": false},
+        { "x": 90, "y": 112, "text": "emi.boulders.secondaries", "tooltip": "emi.boulders.info.secondaries", "shadow": false}
+    ]
+}
