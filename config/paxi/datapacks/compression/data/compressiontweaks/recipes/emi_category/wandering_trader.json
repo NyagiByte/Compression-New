@@ -1,0 +1,7 @@
+{
+    "type": "compressiontweaks:emi_category",
+    "category": "wandering_trader",
+    "icon": {
+        "item": "nyagibits_bytes:scrap_component"
+    }
+}

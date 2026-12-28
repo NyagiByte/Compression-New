@@ -90,6 +90,9 @@
   "emi.fluid_interaction.basalt.blue_ice": "The flowing lava must come into contact with this block.",
   "emi.fluid_interaction.basalt.soul_soil": "Must be present below the point where lava touches the blue ice.",
 
+  "emi.category.compressiontweaks.emi_dynamic_wandering_trader": "Scrap Trading",
+  "emi.wandering_trader.trades_available": "Trades available per visit: %s",
+
   "biome.compressiontweaks.void_biome": "Void",
   "biome.compressiontweaks.crimson_forest": "Crimson Forest",
   "biome.compressiontweaks.warped_forest": "Warped Forest",

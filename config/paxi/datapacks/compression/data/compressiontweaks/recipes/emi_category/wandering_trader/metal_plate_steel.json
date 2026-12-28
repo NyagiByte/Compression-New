@@ -1,0 +1,28 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "wandering_trader",
+    "width": 90,
+    "height": 20,
+    "background": {"path": "compressiontweaks:textures/gui/emi_wandering_trader.png"},
+    "basic_slots": [
+        {
+            "x":1,
+            "y":1,
+            "ingredient":{
+                "item": "nyagibits_bytes:scrap_metal",
+                "count": 64
+            },
+            "is_output": false
+        },
+        {
+            "x":72,
+            "y":1,
+            "ingredient":{
+                "item": "immersiveengineering:plate_steel",
+                "count": 64
+            },
+            "is_output": true,
+            "tooltips": [{"emi.wandering_trader.trades_available": "5"}]
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "wandering_trader",
+    "width": 90,
+    "height": 20,
+    "background": {"path": "compressiontweaks:textures/gui/emi_wandering_trader_2.png"},
+    "basic_slots": [
+        {
+            "x":1,
+            "y":1,
+            "ingredient":{
+                "item": "nyagibits_bytes:scrap_component",
+                "count": 64
+            },
+            "is_output": false
+        },
+        {
+            "x":20,
+            "y":1,
+            "ingredient":{
+                "item": "nyagibits_bytes:scrap_component",
+                "count": 64
+            },
+            "is_output": false
+        },
+        {
+            "x":72,
+            "y":1,
+            "ingredient":{
+                "item": "create:precision_mechanism",
+                "count": 5
+            },
+            "is_output": true,
+            "tooltips": [{"emi.wandering_trader.trades_available": "5"}]
+        }
+    ]
+}
