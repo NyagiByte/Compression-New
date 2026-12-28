@@ -1,0 +1,56 @@
+{
+    "type": "compressiontweaks:emi_assembly",
+    "category": "opa_froth_flotation",
+    "width": 162,
+    "height": 144,
+    "background": {"path": "compressiontweaks:textures/gui/emi_opa_froth_flotation.png"},
+    "basic_slots": [
+        {
+            "x":36, "y":18,
+            "ingredient":{ "item": "chemlib:lead_dust" , "count": 24},
+            "is_output": false,
+            "tooltips": ["emi.opa1214.input"]
+        },
+        {
+            "x":36, "y":54,
+            "ingredient":{ "fluid": "nyagibits_bytes:opa_1214_fluid", "amount": 1000 },
+            "is_output": false,
+            "tooltips": ["emi.opa1214.opa"]
+        },
+        {
+            "x":108, "y":18,
+            "ingredient":{ "fluid": "nyagibits_bytes:froth_opa_lead_fluid", "amount": 1000 },
+            "is_output": true,
+            "tooltips": ["emi.opa1214.opa_froth"]
+        },
+        {
+            "x":108, "y":54,
+            "ingredient":{ "fluid": "nyagibits_bytes:opa_lead_fluid", "amount": 1000 },
+            "is_output": true,
+            "tooltips": ["emi.opa1214.contaminated_opa"]
+        }
+        
+    ],
+    "slot_arrays": [
+        {
+            "x": 82, "y": 90,
+            "ingredients": [
+                {"item": "nyagibits_bytes:pure_lead_dust"},
+                {"item": "nyagibits_bytes:float_separated_lead_dust"}
+            ]
+        },
+        {
+            "x": 82, "y": 126,
+            "ingredients":[
+                {"item": "chemlib:bismuth_dust"},
+                {"item": "chemlib:arsenic_dust"},
+                {"fluid": "nyagibits_bytes:froth_opa_lead_fluid", "amount": 1000}
+            ]
+        }
+    ],
+    "texts": [
+        { "x": 81, "y": 3, "shadow": false, "text": "emi.opa1214.type.lead" },
+        { "x": 81, "y": 75, "shadow": false, "text": "emi.opa1214.primaries", "tooltip": "emi.opa1214.info.primaries" },
+        { "x": 81, "y": 111, "shadow": false, "text": "emi.opa1214.secondaries", "tooltip": "emi.opa1214.info.secondaries" }
+    ]
+}

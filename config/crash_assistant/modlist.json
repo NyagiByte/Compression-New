@@ -9,11 +9,6 @@
     "modId": "abyssal_decor",
     "version": "1.0.0"
   },
-  "ae2timeskip-1.1-1.20.1.jar": {
-    "jarName": "ae2timeskip-1.1-1.20.1.jar",
-    "modId": "ae2timeskip",
-    "version": "1.1-1.20.1"
-  },
   "aiotbotania-1.20.1-4.0.6.jar": {
     "jarName": "aiotbotania-1.20.1-4.0.6.jar",
     "modId": "aiotbotania",
@@ -334,10 +329,10 @@
     "modId": "compressedcreativity",
     "version": "1.20.1-0.2.0"
   },
-  "compressedengineering-1.5.0.jar": {
-    "jarName": "compressedengineering-1.5.0.jar",
+  "compressedengineering-1.5.1.jar": {
+    "jarName": "compressedengineering-1.5.1.jar",
     "modId": "compressedengineering",
-    "version": "1.5.0"
+    "version": "1.5.1"
   },
   "compressiontweaks-1.20.1-2.2.1-all.jar": {
     "jarName": "compressiontweaks-1.20.1-2.2.1-all.jar",
