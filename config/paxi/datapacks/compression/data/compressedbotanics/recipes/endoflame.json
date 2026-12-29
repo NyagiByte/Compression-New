@@ -23,6 +23,6 @@
       }
     ],
     "minTalliedMana": 50000, 
-    "minDecayTicks": 60000, 
-    "maxDecayTicks": 100000 
+    "minDecayTicks": 6000, 
+    "maxDecayTicks": 12000 
   }
