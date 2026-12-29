@@ -3,7 +3,13 @@
     "key": {
       "A": {"item":"nyagibits_bytes:steel_stainless"},
       "B": {"item":"nyagibits_bytes:rune_binder"},
-      "C": {"item":"nyagibits_bytes:sulfur_roll"},
+      "C": [
+        {"item":"nyagibits_bytes:sulfur_roll"},
+        {"item":"nyagibits_bytes:polished_cinnabar"},
+        {"item":"nyagibits_bytes:sintered_proustite"},
+        {"item":"nyagibits_bytes:sintered_cryolite"},
+        {"item":"nyagibits_bytes:de_mineralized_volcanic_sulfur"}
+      ],
       "D": {"item":"minecraft:paper"}
     },
     "pattern": [

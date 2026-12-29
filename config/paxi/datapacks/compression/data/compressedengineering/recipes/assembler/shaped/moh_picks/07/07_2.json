@@ -3,7 +3,12 @@
     "key": {
       "A": {"item":"nyagibits_bytes:steel_stainless"},
       "B": {"item":"nyagibits_bytes:rune_binder"},
-      "C": {"item":"nyagibits_bytes:raw_spodumene"},
+      "C": [
+        {"item":"nyagibits_bytes:raw_spodumene"},
+        {"item":"nyagibits_bytes:polished_chalcedony"},
+        {"item":"nyagibits_bytes:polished_ametrine"},
+        {"item":"nyagibits_bytes:sintered_cassiterite"}
+      ],
       "D": {"item":"minecraft:paper"}
     },
     "pattern": [

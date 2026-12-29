@@ -3,7 +3,15 @@
     "key": {
       "A": {"item":"nyagibits_bytes:steel_stainless"},
       "B": {"item":"nyagibits_bytes:rune_binder"},
-      "C": {"item":"botania:metamorphic_forest_stone"},
+      "C": [
+        {"item":"nyagibits_bytes:raw_lepidolite"},
+        {"item":"nyagibits_bytes:sintered_vanadinite"},
+        {"item":"nyagibits_bytes:sintered_chrysocolla"},
+        {"item":"nyagibits_bytes:sintered_wulfenite"},
+        {"item":"nyagibits_bytes:sintered_millerite"},
+        {"item":"nyagibits_bytes:sintered_cerussite"},
+        {"item":"nyagibits_bytes:sintered_anglesite"}
+      ],
       "D": {"item":"minecraft:paper"}
     },
     "pattern": [
@@ -12,7 +20,7 @@
       "C D"
     ],
     "result": {
-      "count": 1, 
+      "count": 2, 
       "item": "nyagibits_bytes:mohs_pick_03"
   }
   }

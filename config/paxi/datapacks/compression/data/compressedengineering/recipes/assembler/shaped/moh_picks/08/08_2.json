@@ -3,7 +3,7 @@
     "key": {
       "A": {"item":"nyagibits_bytes:steel_stainless"},
       "B": {"item":"nyagibits_bytes:rune_binder"},
-      "C": {"item":"nyagibits_bytes:raw_zirconia"},
+      "C": [{"item":"nyagibits_bytes:raw_zirconia"}, {"item":"nyagibits_bytes:polished_spinel"}],
       "D": {"item":"minecraft:paper"}
     },
     "pattern": [

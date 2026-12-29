@@ -1,0 +1,42 @@
+{
+  "type": "botania:runic_altar",
+  "ingredients": [
+    {
+      "item": "vc_gliders:reinforced_paper_netherite"
+    },
+    {
+      "item": "nyagibits_bytes:wool_yarn"
+    },
+    {
+      "type": "forge:partial_nbt",
+      "item": "botania:mana_tablet",
+      "nbt": { "mana": 500000 }
+    },
+    {
+      "item": "vc_gliders:reinforced_paper_netherite"
+    },
+    {
+      "item": "nyagibits_bytes:wool_yarn"
+    },
+    {
+      "item": "botania:rune_air"
+    },
+    {
+      "item": "vc_gliders:reinforced_paper_netherite"
+    },
+    {
+      "item": "nyagibits_bytes:wool_yarn"
+    },
+    {
+      "item": "vc_gliders:nether_upgrade"
+    }
+  ],
+  "mana": 100000,
+  "catalyst": {
+    "item": "minecraft:elytra"
+  },
+  "output": {
+    "count": 4,
+    "item": "minecraft:elytra"
+  }
+}

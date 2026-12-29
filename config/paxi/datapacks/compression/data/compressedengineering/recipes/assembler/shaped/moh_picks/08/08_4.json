@@ -3,7 +3,13 @@
     "key": {
       "A": {"item":"nyagibits_bytes:steel_stainless"},
       "B": {"item":"nyagibits_bytes:rune_binder"},
-      "C": {"item":"nyagibits_bytes:heliodor"},
+      "C": [
+        {"item":"nyagibits_bytes:heliodor"},
+        {"item":"nyagibits_bytes:morganite"},
+        {"item":"nyagibits_bytes:aquamarine"},
+        {"item":"nyagibits_bytes:pezzottaite"},
+        {"item":"nyagibits_bytes:goshenite"}
+      ],
       "D": {"item":"minecraft:paper"}
     },
     "pattern": [

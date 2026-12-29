@@ -3,7 +3,11 @@
     "key": {
       "A": {"item":"nyagibits_bytes:steel_stainless"},
       "B": {"item":"nyagibits_bytes:rune_binder"},
-      "C": {"item":"nyagibits_bytes:de_mineralized_jet"},
+      "C": [
+        {"item":"mekanism:fluorite_gem"},
+        {"item":"abyssal_decor:ammonite"},
+        {"item":"nuclearcraft:rhodochrosite_gem"}
+      ],
       "D": {"item":"minecraft:paper"}
     },
     "pattern": [
@@ -12,7 +16,7 @@
       "C D"
     ],
     "result": {
-      "count": 2, 
+      "count": 4, 
       "item": "nyagibits_bytes:mohs_pick_04"
   }
   }

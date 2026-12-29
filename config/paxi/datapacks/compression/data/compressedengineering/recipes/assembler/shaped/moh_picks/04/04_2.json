@@ -3,7 +3,15 @@
     "key": {
       "A": {"item":"nyagibits_bytes:steel_stainless"},
       "B": {"item":"nyagibits_bytes:rune_binder"},
-      "C": {"item":"nyagibits_bytes:sintered_sphalerite"},
+      "C": [
+        {"item":"nyagibits_bytes:sintered_sphalerite"},
+        {"item":"nyagibits_bytes:sintered_mimetite"},
+        {"item":"nyagibits_bytes:de_mineralized_jet"},
+        {"item":"nyagibits_bytes:sintered_wurtzite"},
+        {"item":"nyagibits_bytes:sintered_chalcopyrite"},
+        {"item":"nyagibits_bytes:sintered_azurite"},
+        {"item":"nyagibits_bytes:sintered_siderite"}
+      ],
       "D": {"item":"minecraft:paper"}
     },
     "pattern": [

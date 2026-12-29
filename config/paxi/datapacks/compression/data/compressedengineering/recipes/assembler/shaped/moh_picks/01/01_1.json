@@ -3,7 +3,7 @@
     "key": {
       "A": {"item":"nyagibits_bytes:steel_stainless"},
       "B": {"item":"nyagibits_bytes:rune_binder"},
-      "C": {"item":"botania:metamorphic_plains_stone"},
+      "C": [{"item":"botania:metamorphic_plains_stone"},{"item":"botania:metamorphic_mesa_stone"}],
       "D": {"item":"minecraft:paper"}
     },
     "pattern": [
