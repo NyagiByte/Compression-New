@@ -52,38 +52,6 @@
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"119BAA08559348C5"
-				"6C86D86CCAEED256"
-			]
-			description: ["Petrified wood hold ancient genetic information for long gone tree species, &cI wonder if there is a way to generate saplings from this.."]
-			hide_until_deps_complete: true
-			icon: "nyagibits_bytes:raw_petrified_wood"
-			id: "3E430A180563A3E4"
-			rewards: [{
-				id: "72B6511B9A301322"
-				item: "nyagibits_bytes:tier_one_strawberry"
-				type: "item"
-			}]
-			shape: "hexagon"
-			subtitle: "We just need to find a petrified beaver now"
-			tasks: [
-				{
-					id: "7E0AF991458197B1"
-					item: "nyagibits_bytes:raw_petrified_wood"
-					type: "item"
-				}
-				{
-					id: "1DA687025CAC88C0"
-					item: "botania:alchemy_catalyst"
-					type: "item"
-				}
-			]
-			title: "Ancient Wood?"
-			x: 1.0d
-			y: 1.0d
-		}
-		{
 			dependencies: ["404A88584CA083D4"]
 			description: ["Normally you can only get these through processing grass, tho due to the book requirements early game, a new method of cooking saplings to straw was developed"]
 			id: "78551F2F0E25BAF8"
@@ -103,7 +71,10 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["6E7A4B55A9475E35"]
+			dependencies: [
+				"6E7A4B55A9475E35"
+				"1B6DB4F144FE058E"
+			]
 			description: [
 				"You know how to use this, boost those crops!"
 				""
@@ -123,41 +94,11 @@
 				type: "item"
 			}]
 			title: "Skeleton Dust"
-			x: 0.5d
-			y: 2.0d
+			x: -0.5d
+			y: -4.5d
 		}
 		{
-			dependencies: [
-				"44305D597DEAF9D3"
-				"2749DE946E0BF9CB"
-			]
-			description: ["As it turns out Lignite coal acts as a slow release fertilizer and mild pesticide"]
-			icon: "nyagibits_bytes:raw_lignite"
-			id: "4D0360FC736A49F6"
-			rewards: [{
-				id: "12779A49645DB684"
-				item: "nyagibits_bytes:tier_one_strawberry"
-				type: "item"
-			}]
-			subtitle: "Water retention is my passion"
-			tasks: [
-				{
-					id: "7BF5B5259CFE4B4C"
-					item: "ftbquests:missing_item"
-					type: "item"
-				}
-				{
-					id: "56CF9E10AE52207A"
-					item: "nyagibits_bytes:raw_lignite"
-					type: "item"
-				}
-			]
-			title: "I thought coal was bad?"
-			x: 1.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["3EEA9BBB7C2C8043"]
+			dependencies: ["404A88584CA083D4"]
 			description: ["Simple enough to cultivate, just smack it with some bonemeal"]
 			id: "33C1A63A2EBA973D"
 			rewards: [{
@@ -172,8 +113,8 @@
 				type: "item"
 			}]
 			title: "Turtle food"
-			x: -5.5d
-			y: -3.5d
+			x: -5.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["6881ADF9AA924AF6"]
@@ -214,11 +155,11 @@
 				type: "item"
 			}]
 			title: "Tastes good on pasta"
-			x: -3.5d
-			y: 2.0d
+			x: -5.0d
+			y: -5.5d
 		}
 		{
-			dependencies: ["6E7A4B55A9475E35"]
+			dependencies: ["305EF80F7CDC9250"]
 			description: ["Leather! While somewhat annoying early game is very important for multiple items. Get that farm going"]
 			hide_until_deps_complete: true
 			id: "34B64FEF04CB584D"
@@ -234,11 +175,11 @@
 				type: "item"
 			}]
 			title: "I have so much beef left over.."
-			x: -1.5d
-			y: 2.0d
+			x: -7.0d
+			y: -5.5d
 		}
 		{
-			dependencies: ["6E7A4B55A9475E35"]
+			dependencies: ["1A50EF948824D4CE"]
 			description: ["String has many sources some of which entirely avoid interacting with mobs. It's only down here because the top row already has too much"]
 			hide_until_deps_complete: true
 			id: "4DC6F1A0241AA002"
@@ -254,13 +195,14 @@
 				type: "item"
 			}]
 			title: "All tied up"
-			x: -2.0d
-			y: 1.0d
+			x: -4.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
 				"4DC6F1A0241AA002"
 				"63EDC0EBBEFA483E"
+				"305EF80F7CDC9250"
 			]
 			description: [
 				"Block 'o Wool. You already know the deal here get some shears."
@@ -281,8 +223,8 @@
 				type: "item"
 			}]
 			title: "A wolf in.. how do I wear this"
-			x: -2.5d
-			y: 2.0d
+			x: -5.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["1A50EF948824D4CE"]
@@ -300,8 +242,8 @@
 				type: "item"
 			}]
 			title: "Used to be called reeds actually"
-			x: -4.0d
-			y: -2.5d
+			x: -6.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -311,7 +253,7 @@
 			description: [
 				"While technically acquirable in tier 0, they are not needed till tier 1 for the &eBotania Assembly&r"
 				""
-				"While the &eAlchemy Catalyst&r is able to transmute between fish, the &bThermal Aquatic Entangler&r can automate fishing for you"
+				"While the &eAlchemy Catalyst&r is able to transmute between fish, the &bCocoon of Caprice&r can automate fishing for you, along with other goodies"
 			]
 			id: "113F8E288B68C17F"
 			rewards: [{
@@ -326,8 +268,8 @@
 				type: "item"
 			}]
 			title: "Recreational Dolphin Ball"
-			x: -4.0d
-			y: 3.0d
+			x: -5.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["2529C782076D8C7C"]
@@ -346,8 +288,8 @@
 				type: "item"
 			}]
 			title: "Thrashin' Hweat and dying of smallpox"
-			x: -4.5d
-			y: -3.5d
+			x: -7.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["355B90FFB344B930"]
@@ -365,8 +307,8 @@
 				type: "item"
 			}]
 			title: "Solanine flavored taters"
-			x: -6.0d
-			y: -4.5d
+			x: -5.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["113F8E288B68C17F"]
@@ -384,8 +326,8 @@
 				type: "item"
 			}]
 			title: "Do I have to do the Karate Kid Refrence here?"
-			x: -4.0d
-			y: 4.0d
+			x: -5.0d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -406,8 +348,8 @@
 				type: "item"
 			}]
 			title: "Not the human papillomavirus kind of wart"
-			x: -6.5d
-			y: -3.5d
+			x: -6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["113F8E288B68C17F"]
@@ -429,8 +371,8 @@
 				type: "item"
 			}]
 			title: "I prefer my steak liquified, medium rare ofc"
-			x: -5.0d
-			y: 3.0d
+			x: -6.0d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -459,32 +401,65 @@
 				type: "item"
 			}]
 			title: "Mother of Vinegar, Borderline Sisyphean Edition™"
-			x: 1.5d
-			y: -1.5d
+			x: -3.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["6E7A4B55A9475E35"]
+			dependencies: [
+				"6E7A4B55A9475E35"
+				"404A88584CA083D4"
+				"33C1A63A2EBA973D"
+			]
+			description: [
+				"Factory settings growth media."
+				""
+				"Most organisms are &cunable to grow&r on such nutrient defficient agar substrate. But as a starting point it serves as a &agood foundation&r for modification and initial cultivation."
+				""
+				"It's also edible, &cprobably&r."
+			]
 			hide_until_deps_complete: true
 			id: "4D74C44A41F6BABD"
+			rewards: [{
+				id: "601ADAF150348EE6"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			subtitle: "Plate of jelly"
 			tasks: [{
 				id: "7FCEF7BB84393525"
 				item: "nyagibits_bytes:petri_dish_agar_agar"
 				type: "item"
 			}]
-			x: 0.5d
-			y: -1.5d
+			title: "Agagagagagagarrrr"
+			x: -2.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["6E7A4B55A9475E35"]
+			dependencies: [
+				"6E7A4B55A9475E35"
+				"6AACB528AE3E38EC"
+			]
+			description: [
+				"By fermenting some &ajuice&r, vinegar can be yielded."
+				""
+				"Typically this involves an &ealcohol&r state prior, however at this stage the process is &cnot controllable&r and progresses to completion."
+			]
 			hide_until_deps_complete: true
 			id: "391A2CC8B10152E7"
+			rewards: [{
+				id: "727F9D93DC318585"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			subtitle: "It's an acquired taste"
 			tasks: [{
 				id: "7CB446789B624768"
 				item: "nyagibits_bytes:bottle_of_vinegar"
 				type: "item"
 			}]
-			x: 1.0d
-			y: -0.5d
+			title: "Extra Sour Wine"
+			x: -2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["700DE235CD7B7063"]
@@ -506,8 +481,8 @@
 				type: "item"
 			}]
 			title: "Half of a Mayonnaise"
-			x: -3.0d
-			y: 3.0d
+			x: -6.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["5BC1E6CFA3CB657D"]
@@ -522,7 +497,7 @@
 				""
 				"&b&nEven Side-ier Note:&r &7Please for the love of your server admins don't place several stacks of this at once&r"
 			]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			id: "305EF80F7CDC9250"
 			rewards: [{
 				id: "472C74A43FC0507D"
@@ -536,8 +511,8 @@
 				type: "item"
 			}]
 			title: "Nutrient Cube"
-			x: -0.5d
-			y: 4.5d
+			x: -7.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["78551F2F0E25BAF8"]
@@ -552,7 +527,7 @@
 				""
 				"2) Build a &6dedicated setup&r where fresh compost is placed near &amushrooms, water, sunlight, and existing rich soil blocks&r and collect the product when converted"
 			]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			id: "31BD55E4DB8818E7"
 			rewards: [{
 				id: "78D8E3FE0CE8CFCD"
@@ -566,8 +541,8 @@
 				type: "item"
 			}]
 			title: "Plausible Deniability"
-			x: -5.0d
-			y: 0.25d
+			x: -4.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["31BD55E4DB8818E7"]
@@ -594,7 +569,7 @@
 			}]
 			title: "Extra Stinky Dirt"
 			x: -6.0d
-			y: 0.25d
+			y: 0.5d
 		}
 		{
 			dependencies: ["517CB6515C80CA21"]
@@ -694,8 +669,8 @@
 				}
 			]
 			title: "Who needs a Jaded Amaranthus anyways?"
-			x: -7.0d
-			y: 0.25d
+			x: -5.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["5BC1E6CFA3CB657D"]
@@ -717,7 +692,7 @@
 				type: "item"
 			}]
 			title: "Primary Tissue of Drifters"
-			x: -5.0d
+			x: -7.0d
 			y: -2.5d
 		}
 		{
@@ -782,8 +757,8 @@
 				}
 			]
 			title: "Vitamins and more vitamins"
-			x: -0.5d
-			y: 5.5d
+			x: -7.0d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -811,6 +786,251 @@
 			}]
 			title: "Welcome To Organics"
 			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"4D74C44A41F6BABD"
+				"510D255F641BBF5B"
+			]
+			description: [
+				"By mixing in some &bsugar&r and &bdigested casein&r into agar media, Sabouraud agar can be made!"
+				""
+				"&aYeast and fungi&r more broadly flock to this stuff, making growing samples for inoculation or production substantially easier and more productive."
+			]
+			id: "03193E3473CA6E69"
+			rewards: [{
+				id: "3628891CCA4B3893"
+				item: "nyagibits_bytes:tier_one_strawberry"
+				type: "item"
+			}]
+			subtitle: "Yeast goo <3"
+			tasks: [{
+				id: "5AF53B76D10F0131"
+				item: "nyagibits_bytes:petri_dish_sabouraud"
+				type: "item"
+			}]
+			title: "Full of Peptones"
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34B64FEF04CB584D"]
+			description: [
+				"Time to milk this cow and... oh... goodness &cI&r think &cI&r saw a &4glob of manure&r stuck to the udder slip into the bucket... And now that I look at it a small lesion dripped some &eblood&r in as well... And the bucket itself is quite dirty.."
+				""
+				"This.. seems like &6illness waiting to happen&r, more processing should be done."
+			]
+			id: "51F965145967D450"
+			rewards: [{
+				id: "58E8D27965A9FEFC"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			subtitle: "Introducing the new give yourself a horrible disease challenge!!!!"
+			tasks: [{
+				id: "2653F8597DE17AE6"
+				item: "minecraft:milk_bucket"
+				type: "item"
+			}]
+			title: "Full of Poop"
+			x: -8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["51F965145967D450"]
+			description: [
+				"After some careful &6filtering&r, &cheating&r, and &bspinning&r, clean and delicious  products are gotten out of the milk."
+				""
+				"I sure hope conspiracy theorists online don't get any ideas that the &4raw stuff&r is safe in any way. That would be too stupid surely not..."
+			]
+			id: "52D71AABE958CA72"
+			rewards: [{
+				id: "7EF9CB37D768D133"
+				item: "nyagibits_bytes:tier_one_strawberry"
+				type: "item"
+			}]
+			subtitle: "Whipped Cow Juice"
+			tasks: [
+				{
+					id: "1070CD18BCCF558E"
+					item: "nyagibits_bytes:bucket_of_milk_screened"
+					type: "item"
+				}
+				{
+					id: "63D2276A2672ED15"
+					item: "nyagibits_bytes:bucket_of_milk_pasteurized"
+					type: "item"
+				}
+				{
+					id: "513F8A4F5DFC66BA"
+					item: "nyagibits_bytes:bucket_of_milk_skim"
+					type: "item"
+				}
+				{
+					id: "187E1426DDE8EE1F"
+					item: "nyagibits_bytes:bucket_of_milk_lowfat"
+					type: "item"
+				}
+				{
+					id: "0F7797225995E7F7"
+					item: "nyagibits_bytes:cream"
+					type: "item"
+				}
+			]
+			title: "Products of Milk"
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6881ADF9AA924AF6"]
+			description: [
+				"My farms are &efilling up storage&r so quickly! I better build some automation to turn them &coff&r automatically..."
+				""
+				" &l&o&n&cWrong!!!!!!!!! Wrong!!!!!!!!!&r"
+				""
+				"That farm is producing perfectly good &acompostable material&r. "
+				""
+				"It would be a much &6wiser investment&r to set up a &ncentralized composting stack&r to shuttle overflow material to. "
+				""
+				"Turning wasted farm uptime into an &bendless stream of bonemeal&r!"
+			]
+			id: "1B6DB4F144FE058E"
+			rewards: [{
+				id: "7D82E2B4F9418543"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			subtitle: "Keep that ball snowballin'"
+			tasks: [{
+				id: "62240E7FB412D4C5"
+				item: "minecraft:composter"
+				type: "item"
+			}]
+			title: "Pile of Fire Hazard"
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["517CB6515C80CA21"]
+			description: [
+				"By placing a mushroom on &arich soil&r, it will slowly grow into a colony of mushrooms."
+				""
+				"They can then be collected and replanted for &6constant production&r."
+				""
+				"As an added bonus, mushroom colonies &bincrease the speed&r at which organic compost turns into rich soil!"
+			]
+			id: "36F4CC3A40475DB4"
+			rewards: [{
+				id: "33F738FCE8EF0CC6"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			subtitle: "Mushyroom"
+			tasks: [
+				{
+					id: "7C197134FABE1090"
+					item: "farmersdelight:brown_mushroom_colony"
+					type: "item"
+				}
+				{
+					id: "416B6D614F846D32"
+					item: "farmersdelight:red_mushroom_colony"
+					type: "item"
+				}
+			]
+			title: "Amogus"
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"03193E3473CA6E69"
+				"36F4CC3A40475DB4"
+				"4D74C44A41F6BABD"
+			]
+			dependency_requirement: "one_completed"
+			description: ["A small culture of &amushrooms&r can be prepared for &binoculation&r into various organic materials."]
+			id: "288E6AB222193E68"
+			rewards: [{
+				id: "2D9FCBBA29697290"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			subtitle: "There's not mushroom on this dish, ok I'll leave...."
+			tasks: [{
+				id: "7DE538A52B48B0C6"
+				item: "nyagibits_bytes:petri_dish_mushrooms_vanilla"
+				type: "item"
+			}]
+			title: "How Cultured"
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"44305D597DEAF9D3"
+				"288E6AB222193E68"
+				"4D74C44A41F6BABD"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Wood naturally &edoes not compost very&r well due to a &clack of nitrogen&r."
+				""
+				"Meat &edoes not compost very well&r due to &ctoo much nitrogen&r."
+				""
+				"The solution here is clear! Slater your &aexcess wood&r and sticks from your tree farm in the &aflesh&r of all those cows you mulched to get leather. "
+				""
+				"With a small inoculation of mushrooms, you get a pile of &bultra compostable material&r!"
+				""
+				"Each inoculated wood &l&n&6completely fills the composter&r giving huge amounts of bonemeal!"
+			]
+			id: "249BB1F76A3695EB"
+			rewards: [{
+				id: "091804EC673F3814"
+				item: "nyagibits_bytes:tier_zero_strawberry"
+				type: "item"
+			}]
+			subtitle: "Wood Decomposition any%"
+			tasks: [{
+				id: "4C45D8C6EFDBFA0D"
+				item: "nyagibits_bytes:inoculated_wood_pile"
+				type: "item"
+			}]
+			title: "Wood and Shrooms"
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["52D71AABE958CA72"]
+			description: [
+				"By treating &askim milk&r with a tiny dilute amount of &bhydrochloric acid&r, &6rennet&r can be formed."
+				""
+				"Normally this would go into &echeese&r making but here further refinement can yield &6whey protein&r and &6casein protein&r."
+				""
+				"Both products offer controlled methods of &afood preperation&r and &amicrobial cultivation&r! And protein shakes &cI&r suppose."
+			]
+			id: "510D255F641BBF5B"
+			rewards: [{
+				id: "4D56A7EFEB3DDF13"
+				item: "nyagibits_bytes:tier_one_strawberry"
+				type: "item"
+			}]
+			subtitle: "Side effect of gym bro attractant"
+			tasks: [
+				{
+					id: "102BC95A85149C4E"
+					item: "nyagibits_bytes:casein_powder"
+					type: "item"
+				}
+				{
+					id: "409753577A56C386"
+					item: "nyagibits_bytes:whey_powder"
+					type: "item"
+				}
+			]
+			title: "Ultra Processed Milk"
+			x: -7.5d
 			y: 0.5d
 		}
 	]
