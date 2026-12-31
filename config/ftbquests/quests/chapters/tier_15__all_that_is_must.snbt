@@ -8,10 +8,7 @@
 	order_index: 15
 	quest_links: [ ]
 	quests: [{
-		dependencies: [
-			"3BEACE9F3F1EC3AA"
-			"1D2C0C6498C3243F"
-		]
+		dependencies: ["1D2C0C6498C3243F"]
 		dependency_requirement: "one_completed"
 		description: ["Hello! If you are reading this you are too early! The pack is &6WIP&r! The quests here provide a quick overview of what is intended for the devin'"]
 		hide_until_deps_complete: true
