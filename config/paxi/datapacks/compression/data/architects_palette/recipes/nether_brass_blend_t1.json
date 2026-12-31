@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "nyagibits_bytes:enriched_soul_soil"
+        },
+        {
+            "item": "nyagibits_bytes:enriched_soul_soil"
+        },
+        {
+            "item": "minecraft:iron_nugget"
+        },
+        {
+            "item": "minecraft:copper_ingot"
+        }
+    ],
+    "result": {
+        "count": 16,
+        "item": "architects_palette:nether_brass_blend"
+    }
+}

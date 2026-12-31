@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {"item":"minecraft:stick"},
+    "B": {"item":"nyagibits_bytes:enriched_soul_soil"},
+    "C": {"tag":"minecraft:logs"}
+  },
+  "pattern": [
+    " A ",
+    "ABA",
+    "CCC"
+  ],
+  "result": {
+    "count": 4,
+    "item": "minecraft:soul_campfire"
+  }
+}

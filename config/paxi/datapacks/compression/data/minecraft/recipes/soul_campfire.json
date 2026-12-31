@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {"item":"minecraft:stick"},
+    "B": {"tag":"minecraft:soul_fire_base_blocks"},
+    "C": {"tag":"minecraft:logs"}
+  },
+  "pattern": [
+    " A ",
+    "ABA",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "item": "minecraft:soul_campfire"
+  }
+}
